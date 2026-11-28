@@ -1,0 +1,24 @@
+
+BẢNG PHÂN CÔNG NHIỆM VỤ ĐỒ ÁN
+Đề tài: Hệ thống quản lý chế độ dinh dưỡng cá nhân
+
+PHẦN 1 — LỚP DỮ LIỆU
+Họ tên: Nguyễn Quốc Vũ
+Mã sinh viên: 2044240439
+Nhiệm vụ: Các lớp dữ liệu và kiểm tra thông tin thực phẩm.
+File phụ trách: mo_hinh.py
+Các lớp: ThucPham, KhauPhan, BuaAn, MucTieu.
+
+PHẦN 2 — QUẢN LÝ DỮ LIỆU VÀ TÀI KHOẢN
+Họ tên: Huỳnh Đăng Vinh
+Mã sinh viên: 2044240438
+Nhiệm vụ: Lưu JSON, quản lý dữ liệu, tài khoản và nghiệp vụ.
+File phụ trách: du_lieu.py
+Các lớp: KhoJSON, QuanLy.
+
+PHẦN 3 — GIAO DIỆN VÀ KIỂM THỬ
+Họ tên: Hồ Hoài Ân
+Mã sinh viên: 2044240008
+Nhiệm vụ: Giao diện, sự kiện Tkinter và phối hợp kiểm thử.
+File phụ trách: main.py; phối hợp kiểm thử trong kiem_thu.py.
+Các lớp: ThanhTienDo, UngDung.
