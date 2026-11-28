@@ -1,0 +1,272 @@
+[
+  {
+    "ma": "TP001",
+    "ten": "Cơm trắng chín",
+    "nhom": "Ngũ cốc",
+    "nang_luong": 130,
+    "protein": 2.7,
+    "carbohydrate": 28.2,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "TP003",
+    "ten": "Trứng gà luộc",
+    "nhom": "Trứng",
+    "nang_luong": 155,
+    "protein": 12.6,
+    "carbohydrate": 1.1,
+    "chat_beo": 10.6
+  },
+  {
+    "ma": "TP004",
+    "ten": "Chuối",
+    "nhom": "Trái cây",
+    "nang_luong": 89,
+    "protein": 1.1,
+    "carbohydrate": 22.8,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "TP005",
+    "ten": "Bông cải xanh",
+    "nhom": "Rau",
+    "nang_luong": 34,
+    "protein": 2.8,
+    "carbohydrate": 6.6,
+    "chat_beo": 0.4
+  },
+  {
+    "ma": "TP002",
+    "ten": "Táo Golden Delicious sống, có vỏ",
+    "nhom": "Trái cây",
+    "nang_luong": 57,
+    "protein": 0.28,
+    "carbohydrate": 13.6,
+    "chat_beo": 0.15
+  },
+  {
+    "ma": "TP006",
+    "ten": "Cam Florida sống",
+    "nhom": "Trái cây",
+    "nang_luong": 46,
+    "protein": 0.7,
+    "carbohydrate": 11.5,
+    "chat_beo": 0.21
+  },
+  {
+    "ma": "TP007",
+    "ten": "Cà rốt sống",
+    "nhom": "Rau củ",
+    "nang_luong": 41,
+    "protein": 0.93,
+    "carbohydrate": 9.58,
+    "chat_beo": 0.24
+  },
+  {
+    "ma": "TP008",
+    "ten": "Khoai tây đỏ nướng, cả vỏ",
+    "nhom": "Rau củ",
+    "nang_luong": 87,
+    "protein": 2.3,
+    "carbohydrate": 19.6,
+    "chat_beo": 0.15
+  },
+  {
+    "ma": "TP009",
+    "ten": "Sữa nguyên kem 3,25% béo, bổ sung vitamin D",
+    "nhom": "Sữa",
+    "nang_luong": 61,
+    "protein": 3.15,
+    "carbohydrate": 4.8,
+    "chat_beo": 3.25
+  },
+  {
+    "ma": "TP010",
+    "ten": "Đậu phụ cứng sống, dùng canxi sulfat",
+    "nhom": "Đậu",
+    "nang_luong": 144,
+    "protein": 17.3,
+    "carbohydrate": 2.78,
+    "chat_beo": 8.72
+  },
+  {
+    "ma": "TP011",
+    "ten": "Cá hồi Đại Tây Dương nuôi, chín khô",
+    "nhom": "Cá",
+    "nang_luong": 206,
+    "protein": 22.1,
+    "carbohydrate": 0,
+    "chat_beo": 12.4
+  },
+  {
+    "ma": "TP012",
+    "ten": "Dưa chuột sống, có vỏ",
+    "nhom": "Rau củ",
+    "nang_luong": 15,
+    "protein": 0.65,
+    "carbohydrate": 3.63,
+    "chat_beo": 0.11
+  },
+  {
+    "ma": "TP013",
+    "ten": "Khoai lang nướng, phần ruột, có muối",
+    "nhom": "Rau củ",
+    "nang_luong": 90,
+    "protein": 2.01,
+    "carbohydrate": 20.7,
+    "chat_beo": 0.15
+  },
+  {
+    "ma": "TP014",
+    "ten": "Thịt thăn heo nạc nướng",
+    "nhom": "Thịt",
+    "nang_luong": 143,
+    "protein": 26.2,
+    "carbohydrate": 0,
+    "chat_beo": 3.51
+  },
+  {
+    "ma": "TP015",
+    "ten": "Thịt bò xay 90% nạc áp chảo",
+    "nhom": "Thịt",
+    "nang_luong": 204,
+    "protein": 25.2,
+    "carbohydrate": 0,
+    "chat_beo": 10.7
+  },
+  {
+    "ma": "TP016",
+    "ten": "Cá ngừ đóng hộp ngâm nước, không muối, để ráo",
+    "nhom": "Cá",
+    "nang_luong": 116,
+    "protein": 25.5,
+    "carbohydrate": 0,
+    "chat_beo": 0.82
+  },
+  {
+    "ma": "TP017",
+    "ten": "Tôm chín",
+    "nhom": "Hải sản",
+    "nang_luong": 99,
+    "protein": 24,
+    "carbohydrate": 0.2,
+    "chat_beo": 0.28
+  },
+  {
+    "ma": "TP018",
+    "ten": "Cà chua chín đỏ sống",
+    "nhom": "Rau củ",
+    "nang_luong": 18,
+    "protein": 0.88,
+    "carbohydrate": 3.89,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "TP019",
+    "ten": "Rau bina sống",
+    "nhom": "Rau củ",
+    "nang_luong": 23,
+    "protein": 2.86,
+    "carbohydrate": 3.63,
+    "chat_beo": 0.39
+  },
+  {
+    "ma": "TP020",
+    "ten": "Bắp cải sống",
+    "nhom": "Rau củ",
+    "nang_luong": 25,
+    "protein": 1.28,
+    "carbohydrate": 5.8,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "TP021",
+    "ten": "Đu đủ sống",
+    "nhom": "Trái cây",
+    "nang_luong": 43,
+    "protein": 0.47,
+    "carbohydrate": 10.8,
+    "chat_beo": 0.26
+  },
+  {
+    "ma": "TP022",
+    "ten": "Dưa hấu sống",
+    "nhom": "Trái cây",
+    "nang_luong": 30,
+    "protein": 0.61,
+    "carbohydrate": 7.55,
+    "chat_beo": 0.15
+  },
+  {
+    "ma": "TP023",
+    "ten": "Dứa sống, trung bình các giống",
+    "nhom": "Trái cây",
+    "nang_luong": 50,
+    "protein": 0.54,
+    "carbohydrate": 13.1,
+    "chat_beo": 0.12
+  },
+  {
+    "ma": "TP024",
+    "ten": "Bơ sống, trung bình các giống thương mại",
+    "nhom": "Trái cây",
+    "nang_luong": 160,
+    "protein": 2,
+    "carbohydrate": 8.53,
+    "chat_beo": 14.7
+  },
+  {
+    "ma": "TP025",
+    "ten": "Gạo lứt hạt dài đã nấu",
+    "nhom": "Ngũ cốc",
+    "nang_luong": 123,
+    "protein": 2.74,
+    "carbohydrate": 25.6,
+    "chat_beo": 0.97
+  },
+  {
+    "ma": "TP026",
+    "ten": "Bánh mì nguyên cám sản xuất công nghiệp",
+    "nhom": "Ngũ cốc",
+    "nang_luong": 252,
+    "protein": 12.4,
+    "carbohydrate": 42.7,
+    "chat_beo": 3.5
+  },
+  {
+    "ma": "TP027",
+    "ten": "Sữa chua nguyên kem không thêm hương vị",
+    "nhom": "Sữa",
+    "nang_luong": 61,
+    "protein": 3.47,
+    "carbohydrate": 4.66,
+    "chat_beo": 3.25
+  },
+  {
+    "ma": "TP028",
+    "ten": "Đậu phộng rang khô không muối",
+    "nhom": "Đậu và hạt",
+    "nang_luong": 587,
+    "protein": 24.4,
+    "carbohydrate": 21.3,
+    "chat_beo": 49.7
+  },
+  {
+    "ma": "TP029",
+    "ten": "Xoài tươi, chưa chế biến",
+    "nhom": "Trái cây",
+    "nang_luong": 60,
+    "protein": 0.82,
+    "carbohydrate": 15,
+    "chat_beo": 0.38
+  },
+  {
+    "ma": "TP030",
+    "ten": "Đậu đen hạt chín, luộc không muối",
+    "nhom": "Đậu và hạt",
+    "nang_luong": 132,
+    "protein": 8.86,
+    "carbohydrate": 23.7,
+    "chat_beo": 0.54
+  }
+]
