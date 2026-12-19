@@ -1,0 +1,5652 @@
+[
+  {
+    "ma": "TP001",
+    "ten": "Cơm trắng chín",
+    "nhom": "Ngũ cốc",
+    "nang_luong": 130,
+    "protein": 2.7,
+    "carbohydrate": 28.2,
+    "chat_beo": 0.3,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP003",
+    "ten": "Trứng gà luộc",
+    "nhom": "Trứng",
+    "nang_luong": 155,
+    "protein": 12.6,
+    "carbohydrate": 1.1,
+    "chat_beo": 10.6,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP004",
+    "ten": "Chuối",
+    "nhom": "Trái cây",
+    "nang_luong": 89,
+    "protein": 1.1,
+    "carbohydrate": 22.8,
+    "chat_beo": 0.3,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP005",
+    "ten": "Bông cải xanh",
+    "nhom": "Rau",
+    "nang_luong": 34,
+    "protein": 2.8,
+    "carbohydrate": 6.6,
+    "chat_beo": 0.4,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP002",
+    "ten": "Táo Golden Delicious sống, có vỏ",
+    "nhom": "Trái cây",
+    "nang_luong": 57,
+    "protein": 0.28,
+    "carbohydrate": 13.6,
+    "chat_beo": 0.15,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP006",
+    "ten": "Cam Florida sống",
+    "nhom": "Trái cây",
+    "nang_luong": 46,
+    "protein": 0.7,
+    "carbohydrate": 11.5,
+    "chat_beo": 0.21,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP007",
+    "ten": "Cà rốt sống",
+    "nhom": "Rau củ",
+    "nang_luong": 41,
+    "protein": 0.93,
+    "carbohydrate": 9.58,
+    "chat_beo": 0.24,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP008",
+    "ten": "Khoai tây đỏ nướng, cả vỏ",
+    "nhom": "Rau củ",
+    "nang_luong": 87,
+    "protein": 2.3,
+    "carbohydrate": 19.6,
+    "chat_beo": 0.15,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP009",
+    "ten": "Sữa nguyên kem 3,25% béo, bổ sung vitamin D",
+    "nhom": "Sữa",
+    "nang_luong": 61,
+    "protein": 3.15,
+    "carbohydrate": 4.8,
+    "chat_beo": 3.25,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP010",
+    "ten": "Đậu phụ cứng sống, dùng canxi sulfat",
+    "nhom": "Đậu",
+    "nang_luong": 144,
+    "protein": 17.3,
+    "carbohydrate": 2.78,
+    "chat_beo": 8.72,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP011",
+    "ten": "Cá hồi Đại Tây Dương nuôi, chín khô",
+    "nhom": "Cá",
+    "nang_luong": 206,
+    "protein": 22.1,
+    "carbohydrate": 0,
+    "chat_beo": 12.4,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP012",
+    "ten": "Dưa chuột sống, có vỏ",
+    "nhom": "Rau củ",
+    "nang_luong": 15,
+    "protein": 0.65,
+    "carbohydrate": 3.63,
+    "chat_beo": 0.11,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP013",
+    "ten": "Khoai lang nướng, phần ruột, có muối",
+    "nhom": "Rau củ",
+    "nang_luong": 90,
+    "protein": 2.01,
+    "carbohydrate": 20.7,
+    "chat_beo": 0.15,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP014",
+    "ten": "Thịt thăn heo nạc nướng",
+    "nhom": "Thịt",
+    "nang_luong": 143,
+    "protein": 26.2,
+    "carbohydrate": 0,
+    "chat_beo": 3.51,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP015",
+    "ten": "Thịt bò xay 90% nạc áp chảo",
+    "nhom": "Thịt",
+    "nang_luong": 204,
+    "protein": 25.2,
+    "carbohydrate": 0,
+    "chat_beo": 10.7,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP016",
+    "ten": "Cá ngừ đóng hộp ngâm nước, không muối, để ráo",
+    "nhom": "Cá",
+    "nang_luong": 116,
+    "protein": 25.5,
+    "carbohydrate": 0,
+    "chat_beo": 0.82,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP017",
+    "ten": "Tôm chín",
+    "nhom": "Hải sản",
+    "nang_luong": 99,
+    "protein": 24,
+    "carbohydrate": 0.2,
+    "chat_beo": 0.28,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP018",
+    "ten": "Cà chua chín đỏ sống",
+    "nhom": "Rau củ",
+    "nang_luong": 18,
+    "protein": 0.88,
+    "carbohydrate": 3.89,
+    "chat_beo": 0.2,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP019",
+    "ten": "Rau bina sống",
+    "nhom": "Rau củ",
+    "nang_luong": 23,
+    "protein": 2.86,
+    "carbohydrate": 3.63,
+    "chat_beo": 0.39,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP020",
+    "ten": "Bắp cải sống",
+    "nhom": "Rau củ",
+    "nang_luong": 25,
+    "protein": 1.28,
+    "carbohydrate": 5.8,
+    "chat_beo": 0.1,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP021",
+    "ten": "Đu đủ sống",
+    "nhom": "Trái cây",
+    "nang_luong": 43,
+    "protein": 0.47,
+    "carbohydrate": 10.8,
+    "chat_beo": 0.26,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP022",
+    "ten": "Dưa hấu sống",
+    "nhom": "Trái cây",
+    "nang_luong": 30,
+    "protein": 0.61,
+    "carbohydrate": 7.55,
+    "chat_beo": 0.15,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP023",
+    "ten": "Dứa sống, trung bình các giống",
+    "nhom": "Trái cây",
+    "nang_luong": 50,
+    "protein": 0.54,
+    "carbohydrate": 13.1,
+    "chat_beo": 0.12,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP024",
+    "ten": "Bơ sống, trung bình các giống thương mại",
+    "nhom": "Trái cây",
+    "nang_luong": 160,
+    "protein": 2,
+    "carbohydrate": 8.53,
+    "chat_beo": 14.7,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP025",
+    "ten": "Gạo lứt hạt dài đã nấu",
+    "nhom": "Ngũ cốc",
+    "nang_luong": 123,
+    "protein": 2.74,
+    "carbohydrate": 25.6,
+    "chat_beo": 0.97,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP026",
+    "ten": "Bánh mì nguyên cám sản xuất công nghiệp",
+    "nhom": "Ngũ cốc",
+    "nang_luong": 252,
+    "protein": 12.4,
+    "carbohydrate": 42.7,
+    "chat_beo": 3.5,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP027",
+    "ten": "Sữa chua nguyên kem không thêm hương vị",
+    "nhom": "Sữa",
+    "nang_luong": 61,
+    "protein": 3.47,
+    "carbohydrate": 4.66,
+    "chat_beo": 3.25,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP028",
+    "ten": "Đậu phộng rang khô không muối",
+    "nhom": "Đậu và hạt",
+    "nang_luong": 587,
+    "protein": 24.4,
+    "carbohydrate": 21.3,
+    "chat_beo": 49.7,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP029",
+    "ten": "Xoài tươi, chưa chế biến",
+    "nhom": "Trái cây",
+    "nang_luong": 60,
+    "protein": 0.82,
+    "carbohydrate": 15,
+    "chat_beo": 0.38,
+    "don_vi": "g"
+  },
+  {
+    "ma": "TP030",
+    "ten": "Đậu đen hạt chín, luộc không muối",
+    "nhom": "Đậu và hạt",
+    "nang_luong": 132,
+    "protein": 8.86,
+    "carbohydrate": 23.7,
+    "chat_beo": 0.54,
+    "don_vi": "g"
+  },
+  {
+    "ma": "VDD_10001",
+    "ten": "Sữa bò tươi",
+    "nhom": "Sữa và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 74.0,
+    "protein": 3.9,
+    "carbohydrate": 4.8,
+    "chat_beo": 4.4
+  },
+  {
+    "ma": "VDD_10002",
+    "ten": "Sữa dê tươi",
+    "nhom": "Sữa và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 69.0,
+    "protein": 3.5,
+    "carbohydrate": 4.5,
+    "chat_beo": 4.1
+  },
+  {
+    "ma": "VDD_10003",
+    "ten": "Sữa mẹ (sữa người)",
+    "nhom": "Sữa và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 61.0,
+    "protein": 1.5,
+    "carbohydrate": 7.0,
+    "chat_beo": 3.0
+  },
+  {
+    "ma": "VDD_10004",
+    "ten": "Sữa chua",
+    "nhom": "Sữa và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 61.0,
+    "protein": 3.3,
+    "carbohydrate": 3.6,
+    "chat_beo": 3.7
+  },
+  {
+    "ma": "VDD_10006",
+    "ten": "Sữa bột toàn phần",
+    "nhom": "Sữa và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 494.0,
+    "protein": 27.0,
+    "carbohydrate": 38.0,
+    "chat_beo": 26.0
+  },
+  {
+    "ma": "VDD_10007",
+    "ten": "Sữa bột tách béo",
+    "nhom": "Sữa và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 357.0,
+    "protein": 35.0,
+    "carbohydrate": 52.0,
+    "chat_beo": 1.0
+  },
+  {
+    "ma": "VDD_10008",
+    "ten": "Sữa đặc có đường Việt Nam",
+    "nhom": "Sữa và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 336.0,
+    "protein": 8.1,
+    "carbohydrate": 56.0,
+    "chat_beo": 8.8
+  },
+  {
+    "ma": "VDD_1001",
+    "ten": "Gạo, trắng, nếp cái, sống",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 348.0,
+    "protein": 8.6,
+    "carbohydrate": 75.1,
+    "chat_beo": 1.5
+  },
+  {
+    "ma": "VDD_10015",
+    "ten": "Sữa, bò, tiệt trùng, có đường, toàn phần, trắng",
+    "nhom": "Sữa và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 85.0,
+    "protein": 3.9,
+    "carbohydrate": 7.34,
+    "chat_beo": 4.4
+  },
+  {
+    "ma": "VDD_1002",
+    "ten": "Gạo, trắng, nếp thường, sống",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 350.0,
+    "protein": 8.4,
+    "carbohydrate": 75.4,
+    "chat_beo": 1.6
+  },
+  {
+    "ma": "VDD_1003",
+    "ten": "Gạo, trắng, tẻ, giã tay, sống",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 347.0,
+    "protein": 8.1,
+    "carbohydrate": 75.7,
+    "chat_beo": 1.3
+  },
+  {
+    "ma": "VDD_10031",
+    "ten": "Sữa chua, nước/uống, có đường",
+    "nhom": "Sữa và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 62.0,
+    "protein": 3.47,
+    "carbohydrate": 4.66,
+    "chat_beo": 3.25
+  },
+  {
+    "ma": "VDD_10035",
+    "ten": "Sữa chua, đặc, có đường",
+    "nhom": "Sữa và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 65.0,
+    "protein": 3.3,
+    "carbohydrate": 4.66,
+    "chat_beo": 3.7
+  },
+  {
+    "ma": "VDD_10036",
+    "ten": "Sữa chua, đặc, không đường",
+    "nhom": "Sữa và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 61.0,
+    "protein": 3.3,
+    "carbohydrate": 3.6,
+    "chat_beo": 3.7
+  },
+  {
+    "ma": "VDD_1004",
+    "ten": "Gạo, trắng, tẻ, xát máy, sống",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 346.0,
+    "protein": 7.9,
+    "carbohydrate": 76.3,
+    "chat_beo": 1.0
+  },
+  {
+    "ma": "VDD_10047",
+    "ten": "Sữa đặc có đường, Việt Nam",
+    "nhom": "Sữa và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 328.0,
+    "protein": 7.91,
+    "carbohydrate": 54.4,
+    "chat_beo": 8.7
+  },
+  {
+    "ma": "VDD_10048",
+    "ten": "Sữa hộp Milo",
+    "nhom": "Sữa và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 55.0,
+    "protein": 0.92,
+    "carbohydrate": 11.54,
+    "chat_beo": 0.55
+  },
+  {
+    "ma": "VDD_1005",
+    "ten": "Gạo, tẻ, chưa xát (gạo lứt), sống",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 359.0,
+    "protein": 7.5,
+    "carbohydrate": 76.18,
+    "chat_beo": 2.68
+  },
+  {
+    "ma": "VDD_1006",
+    "ten": "Kê, hạt, sống",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 345.0,
+    "protein": 7.0,
+    "carbohydrate": 72.4,
+    "chat_beo": 3.0
+  },
+  {
+    "ma": "VDD_1007",
+    "ten": "Ngô, cả bắp, tươi",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 200.0,
+    "protein": 4.1,
+    "carbohydrate": 40.8,
+    "chat_beo": 2.3
+  },
+  {
+    "ma": "VDD_1007014",
+    "ten": "Ngô tươi, tẻ, nướng",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 274.0,
+    "protein": 5.62,
+    "carbohydrate": 55.89,
+    "chat_beo": 3.15
+  },
+  {
+    "ma": "VDD_1008",
+    "ten": "Ngô, vàng, hạt, khô",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 362.0,
+    "protein": 8.6,
+    "carbohydrate": 71.4,
+    "chat_beo": 4.7
+  },
+  {
+    "ma": "VDD_1009",
+    "ten": "Bánh bao, nhân thịt",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 276.0,
+    "protein": 10.4,
+    "carbohydrate": 34.2,
+    "chat_beo": 10.8
+  },
+  {
+    "ma": "VDD_1010",
+    "ten": "Bánh đa nem",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 335.0,
+    "protein": 4.0,
+    "carbohydrate": 79.4,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_1011",
+    "ten": "Bánh đúc",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 52.0,
+    "protein": 0.9,
+    "carbohydrate": 11.4,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_1012",
+    "ten": "Bánh mỳ",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 250.0,
+    "protein": 7.9,
+    "carbohydrate": 52.8,
+    "chat_beo": 0.8
+  },
+  {
+    "ma": "VDD_1013",
+    "ten": "Bánh phở",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 146.0,
+    "protein": 3.2,
+    "carbohydrate": 31.2,
+    "chat_beo": 0.9
+  },
+  {
+    "ma": "VDD_1014",
+    "ten": "Bánh quẩy",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 200.0,
+    "protein": 3.7,
+    "carbohydrate": 30.8,
+    "chat_beo": 6.8
+  },
+  {
+    "ma": "VDD_1015",
+    "ten": "Bỏng ngô",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 386.0,
+    "protein": 8.6,
+    "carbohydrate": 84.2,
+    "chat_beo": 1.6
+  },
+  {
+    "ma": "VDD_1016",
+    "ten": "Bột gạo, gạo nếp thường",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 365.0,
+    "protein": 8.2,
+    "carbohydrate": 79.4,
+    "chat_beo": 1.6
+  },
+  {
+    "ma": "VDD_1017",
+    "ten": "Bột gạo, gạo tẻ",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 360.0,
+    "protein": 6.6,
+    "carbohydrate": 82.6,
+    "chat_beo": 0.4
+  },
+  {
+    "ma": "VDD_1018",
+    "ten": "Bột mì, trắng",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 347.0,
+    "protein": 11.0,
+    "carbohydrate": 73.2,
+    "chat_beo": 1.1
+  },
+  {
+    "ma": "VDD_1019",
+    "ten": "Bột ngô, ngô vàng",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 367.0,
+    "protein": 8.3,
+    "carbohydrate": 74.5,
+    "chat_beo": 4.0
+  },
+  {
+    "ma": "VDD_1020",
+    "ten": "Bún, tươi",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 116.0,
+    "protein": 1.7,
+    "carbohydrate": 25.3,
+    "chat_beo": 0.9
+  },
+  {
+    "ma": "VDD_1021",
+    "ten": "Cốm, tươi",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 307.0,
+    "protein": 4.4,
+    "carbohydrate": 68.3,
+    "chat_beo": 1.7
+  },
+  {
+    "ma": "VDD_1022",
+    "ten": "Mỳ sợi, khô",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 350.0,
+    "protein": 11.0,
+    "carbohydrate": 74.5,
+    "chat_beo": 0.9
+  },
+  {
+    "ma": "VDD_1023",
+    "ten": "Ngô, cả bắp, nếp, luộc",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 172.0,
+    "protein": 3.9,
+    "carbohydrate": 34.1,
+    "chat_beo": 2.2
+  },
+  {
+    "ma": "VDD_1024002",
+    "ten": "Xôi nếp cẩm",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 235.0,
+    "protein": 5.59,
+    "carbohydrate": 49.21,
+    "chat_beo": 1.71
+  },
+  {
+    "ma": "VDD_1027014",
+    "ten": "Ngô tươi, nếp, nướng",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 274.0,
+    "protein": 5.62,
+    "carbohydrate": 55.89,
+    "chat_beo": 3.15
+  },
+  {
+    "ma": "VDD_1032",
+    "ten": "Bánh mì, vuông, ngọt",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 384.0,
+    "protein": 7.89,
+    "carbohydrate": 52.63,
+    "chat_beo": 15.79
+  },
+  {
+    "ma": "VDD_1038",
+    "ten": "Bánh bao chay",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 221.0,
+    "protein": 6.1,
+    "carbohydrate": 48.0,
+    "chat_beo": 0.5
+  },
+  {
+    "ma": "VDD_1043",
+    "ten": "Mỳ  ăn liền, lúa mì",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 364.0,
+    "protein": 6.7,
+    "carbohydrate": 70.9,
+    "chat_beo": 5.9
+  },
+  {
+    "ma": "VDD_1043002",
+    "ten": "Mỳ ăn liền, lúa mì, luộc",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 102.0,
+    "protein": 1.88,
+    "carbohydrate": 19.86,
+    "chat_beo": 1.65
+  },
+  {
+    "ma": "VDD_1045",
+    "ten": "Sợi mỳ Quảng",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 351.8,
+    "protein": 5.32,
+    "carbohydrate": 82.23,
+    "chat_beo": 0.27
+  },
+  {
+    "ma": "VDD_1046002",
+    "ten": "Nui, luộc",
+    "nhom": "Ngũ cốc và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 371.0,
+    "protein": 13.0,
+    "carbohydrate": 74.7,
+    "chat_beo": 1.51
+  },
+  {
+    "ma": "VDD_11002",
+    "ten": "Dưa chuột hộp",
+    "nhom": "Đồ hộp",
+    "don_vi": "g",
+    "nang_luong": 19.0,
+    "protein": 0.3,
+    "carbohydrate": 4.16,
+    "chat_beo": 0.14
+  },
+  {
+    "ma": "VDD_11003",
+    "ten": "Dứa hộp",
+    "nhom": "Đồ hộp",
+    "don_vi": "g",
+    "nang_luong": 57.0,
+    "protein": 0.3,
+    "carbohydrate": 13.84,
+    "chat_beo": 0.06
+  },
+  {
+    "ma": "VDD_11004",
+    "ten": "Lạc chao dầu",
+    "nhom": "Đồ hộp",
+    "don_vi": "g",
+    "nang_luong": 680.0,
+    "protein": 25.7,
+    "carbohydrate": 10.3,
+    "chat_beo": 59.5
+  },
+  {
+    "ma": "VDD_11006",
+    "ten": "Mận nước đường",
+    "nhom": "Đồ hộp",
+    "don_vi": "g",
+    "nang_luong": 62.0,
+    "protein": 0.3,
+    "carbohydrate": 14.9,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_11013",
+    "ten": "Nước dứa hộp",
+    "nhom": "Đồ hộp",
+    "don_vi": "g",
+    "nang_luong": 41.0,
+    "protein": 0.3,
+    "carbohydrate": 9.74,
+    "chat_beo": 0.06
+  },
+  {
+    "ma": "VDD_11016",
+    "ten": "Cá trích hộp",
+    "nhom": "Đồ hộp",
+    "don_vi": "g",
+    "nang_luong": 233.0,
+    "protein": 22.3,
+    "carbohydrate": 3.5,
+    "chat_beo": 14.4
+  },
+  {
+    "ma": "VDD_11019",
+    "ten": "Thịt lợn hộp",
+    "nhom": "Đồ hộp",
+    "don_vi": "g",
+    "nang_luong": 344.0,
+    "protein": 17.3,
+    "carbohydrate": 2.7,
+    "chat_beo": 29.3
+  },
+  {
+    "ma": "VDD_11022",
+    "ten": "Cá ngừ hộp",
+    "nhom": "Đồ hộp",
+    "don_vi": "g",
+    "nang_luong": 85.0,
+    "protein": 19.0,
+    "carbohydrate": 0.08,
+    "chat_beo": 0.94
+  },
+  {
+    "ma": "VDD_11023",
+    "ten": "Cá nục hộp",
+    "nhom": "Đồ hộp",
+    "don_vi": "g",
+    "nang_luong": 233.0,
+    "protein": 22.3,
+    "carbohydrate": 3.5,
+    "chat_beo": 14.4
+  },
+  {
+    "ma": "VDD_12001",
+    "ten": "Bánh bích cốt",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 349.0,
+    "protein": 12.3,
+    "carbohydrate": 72.1,
+    "chat_beo": 1.3
+  },
+  {
+    "ma": "VDD_12002",
+    "ten": "Bánh bích quy",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 378.0,
+    "protein": 8.8,
+    "carbohydrate": 75.6,
+    "chat_beo": 4.5
+  },
+  {
+    "ma": "VDD_12003",
+    "ten": "Bánh chả",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 399.0,
+    "protein": 3.4,
+    "carbohydrate": 81.5,
+    "chat_beo": 6.6
+  },
+  {
+    "ma": "VDD_12004",
+    "ten": "Bánh con cá",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 369.0,
+    "protein": 7.5,
+    "carbohydrate": 79.8,
+    "chat_beo": 2.2
+  },
+  {
+    "ma": "VDD_12005",
+    "ten": "Bánh đậu xanh",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 420.0,
+    "protein": 15.6,
+    "carbohydrate": 63.5,
+    "chat_beo": 11.5
+  },
+  {
+    "ma": "VDD_12006",
+    "ten": "Bánh kem xốp",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 506.0,
+    "protein": 8.3,
+    "carbohydrate": 64.2,
+    "chat_beo": 24.0
+  },
+  {
+    "ma": "VDD_12007",
+    "ten": "Bánh khảo chay",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 377.0,
+    "protein": 3.2,
+    "carbohydrate": 90.4,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_12008",
+    "ten": "Bánh quế",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 436.0,
+    "protein": 8.3,
+    "carbohydrate": 76.7,
+    "chat_beo": 10.7
+  },
+  {
+    "ma": "VDD_12009",
+    "ten": "Bánh sô cô la",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 449.0,
+    "protein": 3.9,
+    "carbohydrate": 68.8,
+    "chat_beo": 17.6
+  },
+  {
+    "ma": "VDD_12010",
+    "ten": "Bánh thỏi sô cô la",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 543.0,
+    "protein": 4.9,
+    "carbohydrate": 62.5,
+    "chat_beo": 30.4
+  },
+  {
+    "ma": "VDD_12011",
+    "ten": "Bánh trứng nhện",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 369.0,
+    "protein": 9.6,
+    "carbohydrate": 74.4,
+    "chat_beo": 3.7
+  },
+  {
+    "ma": "VDD_12012",
+    "ten": "Bột ca cao",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 423.0,
+    "protein": 23.3,
+    "carbohydrate": 44.2,
+    "chat_beo": 17.0
+  },
+  {
+    "ma": "VDD_12015",
+    "ten": "Kẹo bơ cứng",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 448.0,
+    "protein": 2.1,
+    "carbohydrate": 71.1,
+    "chat_beo": 17.2
+  },
+  {
+    "ma": "VDD_12018",
+    "ten": "Kẹo dừa mềm",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 425.0,
+    "protein": 0.6,
+    "carbohydrate": 78.1,
+    "chat_beo": 12.2
+  },
+  {
+    "ma": "VDD_12019",
+    "ten": "Kẹo dứa mềm",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 425.0,
+    "protein": 0.6,
+    "carbohydrate": 78.1,
+    "chat_beo": 12.2
+  },
+  {
+    "ma": "VDD_12020",
+    "ten": "Kẹo lạc",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 458.0,
+    "protein": 10.3,
+    "carbohydrate": 67.0,
+    "chat_beo": 16.5
+  },
+  {
+    "ma": "VDD_12022",
+    "ten": "Kẹo sô cô la",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 393.0,
+    "protein": 1.6,
+    "carbohydrate": 86.3,
+    "chat_beo": 4.6
+  },
+  {
+    "ma": "VDD_12023",
+    "ten": "Kẹo sữa",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 390.0,
+    "protein": 2.9,
+    "carbohydrate": 83.0,
+    "chat_beo": 5.2
+  },
+  {
+    "ma": "VDD_12024",
+    "ten": "Kẹo vừng viên",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 424.0,
+    "protein": 2.8,
+    "carbohydrate": 87.6,
+    "chat_beo": 6.9
+  },
+  {
+    "ma": "VDD_12027",
+    "ten": "Mứt lạc",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 433.0,
+    "protein": 5.4,
+    "carbohydrate": 83.6,
+    "chat_beo": 8.6
+  },
+  {
+    "ma": "VDD_12044",
+    "ten": "Bánh chocopie",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 435.3,
+    "protein": 5.51,
+    "carbohydrate": 66.12,
+    "chat_beo": 16.53
+  },
+  {
+    "ma": "VDD_12053",
+    "ten": "Bánh sữa",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 427.0,
+    "protein": 10.32,
+    "carbohydrate": 70.95,
+    "chat_beo": 11.35
+  },
+  {
+    "ma": "VDD_12066",
+    "ten": "Bim bim, gạo, mặn",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 458.0,
+    "protein": 5.0,
+    "carbohydrate": 47.5,
+    "chat_beo": 27.5
+  },
+  {
+    "ma": "VDD_12072",
+    "ten": "Đậu phộng da cá",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 540.0,
+    "protein": 13.33,
+    "carbohydrate": 46.67,
+    "chat_beo": 33.33
+  },
+  {
+    "ma": "VDD_12073",
+    "ten": "Kem ngô",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 199.0,
+    "protein": 3.2,
+    "carbohydrate": 27.6,
+    "chat_beo": 8.4
+  },
+  {
+    "ma": "VDD_12077",
+    "ten": "Kem que Merino Cacao - Sô cô la",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 227.0,
+    "protein": 3.8,
+    "carbohydrate": 28.2,
+    "chat_beo": 11.0
+  },
+  {
+    "ma": "VDD_12078",
+    "ten": "Kem đậu xanh",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 227.0,
+    "protein": 3.8,
+    "carbohydrate": 28.2,
+    "chat_beo": 11.0
+  },
+  {
+    "ma": "VDD_12079",
+    "ten": "Kem tươi",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 1.0,
+    "protein": 2.4,
+    "carbohydrate": 3.1,
+    "chat_beo": 35.5
+  },
+  {
+    "ma": "VDD_12084",
+    "ten": "Bánh bông lan",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 489.0,
+    "protein": 5.1,
+    "carbohydrate": 50.8,
+    "chat_beo": 29.5
+  },
+  {
+    "ma": "VDD_12085",
+    "ten": "Bánh gấu",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 475.7,
+    "protein": 5.41,
+    "carbohydrate": 64.86,
+    "chat_beo": 21.62
+  },
+  {
+    "ma": "VDD_12086",
+    "ten": "Bánh ngũ cốc cao năng lượng",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 500.0,
+    "protein": 14.1,
+    "carbohydrate": 39.1,
+    "chat_beo": 31.9
+  },
+  {
+    "ma": "VDD_12087",
+    "ten": "Bánh quy tròn nhân kem Ritz",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 507.0,
+    "protein": 6.9,
+    "carbohydrate": 56.3,
+    "chat_beo": 28.3
+  },
+  {
+    "ma": "VDD_12088",
+    "ten": "Bánh trứng Custas",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 434.0,
+    "protein": 4.26,
+    "carbohydrate": 46.81,
+    "chat_beo": 25.53
+  },
+  {
+    "ma": "VDD_12089",
+    "ten": "Bánh gối",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 318.0,
+    "protein": 3.7,
+    "carbohydrate": 55.42,
+    "chat_beo": 9.1
+  },
+  {
+    "ma": "VDD_12090",
+    "ten": "Bánh rán nhân đỗ",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 318.0,
+    "protein": 3.7,
+    "carbohydrate": 55.42,
+    "chat_beo": 9.1
+  },
+  {
+    "ma": "VDD_12091",
+    "ten": "Bánh tiêu",
+    "nhom": "Đồ ngọt (đường, bánh, mứt, kẹo)",
+    "don_vi": "g",
+    "nang_luong": 318.0,
+    "protein": 3.7,
+    "carbohydrate": 55.42,
+    "chat_beo": 9.1
+  },
+  {
+    "ma": "VDD_13001",
+    "ten": "Cary bột",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 318.0,
+    "protein": 8.2,
+    "carbohydrate": 54.9,
+    "chat_beo": 7.3
+  },
+  {
+    "ma": "VDD_13002",
+    "ten": "Gừng khô (bột)",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 346.0,
+    "protein": 7.6,
+    "carbohydrate": 74.5,
+    "chat_beo": 2.9
+  },
+  {
+    "ma": "VDD_13003",
+    "ten": "Gừng tươi",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 41.0,
+    "protein": 0.4,
+    "carbohydrate": 8.59,
+    "chat_beo": 0.51
+  },
+  {
+    "ma": "VDD_13004",
+    "ten": "Hạt tiêu",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 365.0,
+    "protein": 7.0,
+    "carbohydrate": 67.6,
+    "chat_beo": 7.4
+  },
+  {
+    "ma": "VDD_13006",
+    "ten": "Nghệ khô, bột",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 380.0,
+    "protein": 7.83,
+    "carbohydrate": 64.91,
+    "chat_beo": 9.88
+  },
+  {
+    "ma": "VDD_13007",
+    "ten": "Nghệ tươi",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 51.0,
+    "protein": 1.1,
+    "carbohydrate": 11.0,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_13008",
+    "ten": "ớt khô bột",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 322.0,
+    "protein": 15.6,
+    "carbohydrate": 55.4,
+    "chat_beo": 4.2
+  },
+  {
+    "ma": "VDD_13010",
+    "ten": "Magi",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 65.0,
+    "protein": 10.0,
+    "carbohydrate": 6.1,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_13012",
+    "ten": "Mắm tôm loãng",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 44.0,
+    "protein": 7.0,
+    "carbohydrate": 2.1,
+    "chat_beo": 0.8
+  },
+  {
+    "ma": "VDD_13013",
+    "ten": "Mắm tép chua",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 68.0,
+    "protein": 8.7,
+    "carbohydrate": 5.5,
+    "chat_beo": 1.2
+  },
+  {
+    "ma": "VDD_13017",
+    "ten": "Nước mắm cá",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 35.0,
+    "protein": 5.06,
+    "carbohydrate": 3.64,
+    "chat_beo": 0.01
+  },
+  {
+    "ma": "VDD_13019",
+    "ten": "Tương ngô",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 75.0,
+    "protein": 3.9,
+    "carbohydrate": 14.5,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_13020",
+    "ten": "Tương nếp",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 86.0,
+    "protein": 4.3,
+    "carbohydrate": 15.7,
+    "chat_beo": 0.7
+  },
+  {
+    "ma": "VDD_13021",
+    "ten": "Tương ớt",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 41.0,
+    "protein": 0.5,
+    "carbohydrate": 8.5,
+    "chat_beo": 0.5
+  },
+  {
+    "ma": "VDD_13022",
+    "ten": "Xì dầu",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 55.0,
+    "protein": 6.3,
+    "carbohydrate": 7.46,
+    "chat_beo": 0.04
+  },
+  {
+    "ma": "VDD_13024",
+    "ten": "Sả",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 1.0,
+    "protein": 0.8,
+    "carbohydrate": 16.5,
+    "chat_beo": 1.0
+  },
+  {
+    "ma": "VDD_13026",
+    "ten": "Bột nêm",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 188.0,
+    "protein": 12.73,
+    "carbohydrate": 30.18,
+    "chat_beo": 1.82
+  },
+  {
+    "ma": "VDD_13027",
+    "ten": "Dầu hào",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 73.0,
+    "protein": 2.9,
+    "carbohydrate": 14.7,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_13032",
+    "ten": "Nước sốt cà chua",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 1.0,
+    "protein": 1.1,
+    "carbohydrate": 27.4,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_13039",
+    "ten": "Ớt tươi",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 18.0,
+    "protein": 1.4,
+    "carbohydrate": 2.6,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_13044",
+    "ten": "Mù tạt",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 69.0,
+    "protein": 4.25,
+    "carbohydrate": 5.3,
+    "chat_beo": 3.38
+  },
+  {
+    "ma": "VDD_13045",
+    "ten": "Bột chiên giòn",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 351.6,
+    "protein": 8.5,
+    "carbohydrate": 74.9,
+    "chat_beo": 2.0
+  },
+  {
+    "ma": "VDD_13054",
+    "ten": "Sa tế",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 70.0,
+    "protein": 1.1,
+    "carbohydrate": 4.1,
+    "chat_beo": 5.5
+  },
+  {
+    "ma": "VDD_13056",
+    "ten": "Bột hạt điều đỏ",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 1.0,
+    "protein": 11.5,
+    "carbohydrate": 42.2,
+    "chat_beo": 2.23
+  },
+  {
+    "ma": "VDD_13067",
+    "ten": "Bột chiên xù",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 383.0,
+    "protein": 11.4,
+    "carbohydrate": 75.9,
+    "chat_beo": 3.75
+  },
+  {
+    "ma": "VDD_13072",
+    "ten": "Hạt ý dĩ",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 358.0,
+    "protein": 14.2,
+    "carbohydrate": 67.2,
+    "chat_beo": 3.6
+  },
+  {
+    "ma": "VDD_13073",
+    "ten": "Nước ướp gà nướng",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 1.0,
+    "protein": 0.82,
+    "carbohydrate": 40.8,
+    "chat_beo": 0.63
+  },
+  {
+    "ma": "VDD_13074",
+    "ten": "Nước ướp thịt kho",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 269.9,
+    "protein": 2.8,
+    "carbohydrate": 49.6,
+    "chat_beo": 6.7
+  },
+  {
+    "ma": "VDD_13075",
+    "ten": "Gói thuốc bắc (dùng để hầm thịt)",
+    "nhom": "Gia vị, nước chấm",
+    "don_vi": "g",
+    "nang_luong": 281.0,
+    "protein": 4.72,
+    "carbohydrate": 72.5,
+    "chat_beo": 0.5
+  },
+  {
+    "ma": "VDD_14005",
+    "ten": "Nước cam tươi",
+    "nhom": "Nước giải khát",
+    "don_vi": "g",
+    "nang_luong": 23.0,
+    "protein": 0.7,
+    "carbohydrate": 4.7,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_14006",
+    "ten": "Nước dừa non tươi",
+    "nhom": "Nước giải khát",
+    "don_vi": "g",
+    "nang_luong": 21.0,
+    "protein": 0.4,
+    "carbohydrate": 4.7,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_14007",
+    "ten": "Nước ép cà chua",
+    "nhom": "Nước giải khát",
+    "don_vi": "g",
+    "nang_luong": 21.0,
+    "protein": 0.8,
+    "carbohydrate": 3.0,
+    "chat_beo": 0.6
+  },
+  {
+    "ma": "VDD_14009",
+    "ten": "Nước quít tươi",
+    "nhom": "Nước giải khát",
+    "don_vi": "g",
+    "nang_luong": 25.0,
+    "protein": 0.4,
+    "carbohydrate": 5.3,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_14026",
+    "ten": "Cà phê sữa hòa tan",
+    "nhom": "Nước giải khát",
+    "don_vi": "g",
+    "nang_luong": 392.0,
+    "protein": 2.36,
+    "carbohydrate": 94.9,
+    "chat_beo": 0.36
+  },
+  {
+    "ma": "VDD_14047",
+    "ten": "Nước ép dưa hấu",
+    "nhom": "Nước giải khát",
+    "don_vi": "g",
+    "nang_luong": 34.0,
+    "protein": 0.61,
+    "carbohydrate": 7.55,
+    "chat_beo": 0.15
+  },
+  {
+    "ma": "VDD_14054",
+    "ten": "Nước ép đào đóng hộp",
+    "nhom": "Nước giải khát",
+    "don_vi": "g",
+    "nang_luong": 57.0,
+    "protein": 0.27,
+    "carbohydrate": 13.92,
+    "chat_beo": 0.02
+  },
+  {
+    "ma": "VDD_15001",
+    "ten": "Bánh bao chiên có nhân",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 177.0,
+    "protein": 2.3,
+    "carbohydrate": 19.31,
+    "chat_beo": 10.1
+  },
+  {
+    "ma": "VDD_15002",
+    "ten": "Bánh bèo",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 118.0,
+    "protein": 1.8,
+    "carbohydrate": 18.15,
+    "chat_beo": 4.2
+  },
+  {
+    "ma": "VDD_15003",
+    "ten": "Bánh bột lọc",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 137.0,
+    "protein": 6.8,
+    "carbohydrate": 17.74,
+    "chat_beo": 4.3
+  },
+  {
+    "ma": "VDD_15004",
+    "ten": "Bánh chay",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 156.0,
+    "protein": 3.3,
+    "carbohydrate": 28.71,
+    "chat_beo": 3.1
+  },
+  {
+    "ma": "VDD_15005",
+    "ten": "Bánh chín tầng mây",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 169.0,
+    "protein": 0.2,
+    "carbohydrate": 40.77,
+    "chat_beo": 0.6
+  },
+  {
+    "ma": "VDD_15006",
+    "ten": "Bánh chưng",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 181.0,
+    "protein": 4.3,
+    "carbohydrate": 31.6,
+    "chat_beo": 4.2
+  },
+  {
+    "ma": "VDD_15007",
+    "ten": "Bánh chuối",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 297.0,
+    "protein": 2.0,
+    "carbohydrate": 40.34,
+    "chat_beo": 14.2
+  },
+  {
+    "ma": "VDD_15008",
+    "ten": "Bánh cốm",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 250.0,
+    "protein": 3.4,
+    "carbohydrate": 58.5,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_15009",
+    "ten": "Bánh cuốn",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 129.0,
+    "protein": 3.0,
+    "carbohydrate": 17.4,
+    "chat_beo": 5.3
+  },
+  {
+    "ma": "VDD_15010",
+    "ten": "Bánh cuốn nóng nhân thịt",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 102.0,
+    "protein": 2.1,
+    "carbohydrate": 17.65,
+    "chat_beo": 2.6
+  },
+  {
+    "ma": "VDD_15011",
+    "ten": "Bánh dẻo nhân thập cẩm",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 349.0,
+    "protein": 5.0,
+    "carbohydrate": 60.3,
+    "chat_beo": 9.8
+  },
+  {
+    "ma": "VDD_15012",
+    "ten": "Bánh dẻo nhân trứng",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 338.0,
+    "protein": 7.4,
+    "carbohydrate": 58.6,
+    "chat_beo": 8.2
+  },
+  {
+    "ma": "VDD_15013",
+    "ten": "Bánh đúc nguội",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 88.0,
+    "protein": 2.0,
+    "carbohydrate": 15.36,
+    "chat_beo": 2.1
+  },
+  {
+    "ma": "VDD_15014",
+    "ten": "Bánh đúc nóng",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 108.0,
+    "protein": 3.9,
+    "carbohydrate": 8.95,
+    "chat_beo": 6.3
+  },
+  {
+    "ma": "VDD_15015",
+    "ten": "Bánh gai",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 251.0,
+    "protein": 4.7,
+    "carbohydrate": 52.3,
+    "chat_beo": 2.5
+  },
+  {
+    "ma": "VDD_15016",
+    "ten": "Bánh gio",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 173.0,
+    "protein": 2.0,
+    "carbohydrate": 40.44,
+    "chat_beo": 0.4
+  },
+  {
+    "ma": "VDD_15017",
+    "ten": "Bánh giò",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 234.0,
+    "protein": 2.8,
+    "carbohydrate": 16.3,
+    "chat_beo": 17.5
+  },
+  {
+    "ma": "VDD_15018",
+    "ten": "Bánh khoai",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 141.0,
+    "protein": 4.1,
+    "carbohydrate": 27.64,
+    "chat_beo": 1.6
+  },
+  {
+    "ma": "VDD_15019",
+    "ten": "Bánh khoái",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 159.0,
+    "protein": 0.6,
+    "carbohydrate": 16.26,
+    "chat_beo": 10.2
+  },
+  {
+    "ma": "VDD_15020",
+    "ten": "Bánh khoai sọ chiên",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 197.0,
+    "protein": 5.6,
+    "carbohydrate": 24.9,
+    "chat_beo": 8.3
+  },
+  {
+    "ma": "VDD_15021",
+    "ten": "Bánh khúc",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 249.0,
+    "protein": 4.1,
+    "carbohydrate": 49.7,
+    "chat_beo": 3.8
+  },
+  {
+    "ma": "VDD_15022",
+    "ten": "Bánh mè",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 482.0,
+    "protein": 5.5,
+    "carbohydrate": 55.42,
+    "chat_beo": 26.5
+  },
+  {
+    "ma": "VDD_15023",
+    "ten": "Bánh mì xíu mại",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 189.0,
+    "protein": 11.3,
+    "carbohydrate": 19.0,
+    "chat_beo": 7.5
+  },
+  {
+    "ma": "VDD_15024",
+    "ten": "Bánh mỳ patê",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 266.0,
+    "protein": 9.8,
+    "carbohydrate": 31.9,
+    "chat_beo": 11.0
+  },
+  {
+    "ma": "VDD_15025",
+    "ten": "Bánh nếp",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 216.0,
+    "protein": 5.0,
+    "carbohydrate": 41.77,
+    "chat_beo": 3.2
+  },
+  {
+    "ma": "VDD_15026",
+    "ten": "Bánh nướng nhân thập cẩm",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 386.0,
+    "protein": 5.2,
+    "carbohydrate": 58.1,
+    "chat_beo": 14.8
+  },
+  {
+    "ma": "VDD_15027",
+    "ten": "Bánh nướng nhân trứng đỗ xanh",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 371.0,
+    "protein": 9.6,
+    "carbohydrate": 51.9,
+    "chat_beo": 13.9
+  },
+  {
+    "ma": "VDD_15028",
+    "ten": "Bánh phu thê (su sê, xu xuê)",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 185.0,
+    "protein": 2.1,
+    "carbohydrate": 41.1,
+    "chat_beo": 1.3
+  },
+  {
+    "ma": "VDD_15029",
+    "ten": "Bánh rán bọc đường",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 318.0,
+    "protein": 3.7,
+    "carbohydrate": 55.42,
+    "chat_beo": 9.1
+  },
+  {
+    "ma": "VDD_15030",
+    "ten": "Bánh tẻ",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 104.0,
+    "protein": 1.5,
+    "carbohydrate": 17.23,
+    "chat_beo": 3.2
+  },
+  {
+    "ma": "VDD_15031",
+    "ten": "Bánh tôm",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 204.0,
+    "protein": 4.0,
+    "carbohydrate": 22.64,
+    "chat_beo": 10.8
+  },
+  {
+    "ma": "VDD_15032",
+    "ten": "Bánh trôi",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 202.0,
+    "protein": 2.8,
+    "carbohydrate": 46.37,
+    "chat_beo": 0.6
+  },
+  {
+    "ma": "VDD_15033",
+    "ten": "Bún bò Nam bộ",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 81.0,
+    "protein": 3.2,
+    "carbohydrate": 15.73,
+    "chat_beo": 0.6
+  },
+  {
+    "ma": "VDD_15034",
+    "ten": "Bún chả",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 136.0,
+    "protein": 6.1,
+    "carbohydrate": 17.9,
+    "chat_beo": 4.4
+  },
+  {
+    "ma": "VDD_15035",
+    "ten": "Bún cua",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 53.0,
+    "protein": 2.1,
+    "carbohydrate": 9.1,
+    "chat_beo": 0.9
+  },
+  {
+    "ma": "VDD_15036",
+    "ten": "Bún đậu",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 151.0,
+    "protein": 3.0,
+    "carbohydrate": 20.3,
+    "chat_beo": 6.4
+  },
+  {
+    "ma": "VDD_15037",
+    "ten": "Bún dọc mùng",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 408.0,
+    "protein": 3.0,
+    "carbohydrate": 8.3,
+    "chat_beo": 2.6
+  },
+  {
+    "ma": "VDD_15038",
+    "ten": "Bún nem",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 120.0,
+    "protein": 3.3,
+    "carbohydrate": 17.8,
+    "chat_beo": 3.9
+  },
+  {
+    "ma": "VDD_15039",
+    "ten": "Bún ốc",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 62.0,
+    "protein": 3.1,
+    "carbohydrate": 10.9,
+    "chat_beo": 0.7
+  },
+  {
+    "ma": "VDD_15040",
+    "ten": "Caramen",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 109.0,
+    "protein": 5.2,
+    "carbohydrate": 12.81,
+    "chat_beo": 4.1
+  },
+  {
+    "ma": "VDD_15041",
+    "ten": "Chả quế",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 339.0,
+    "protein": 18.3,
+    "carbohydrate": 1.1,
+    "chat_beo": 29.0
+  },
+  {
+    "ma": "VDD_15042",
+    "ten": "Cháo lòng",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 69.0,
+    "protein": 1.4,
+    "carbohydrate": 6.0,
+    "chat_beo": 4.4
+  },
+  {
+    "ma": "VDD_15043",
+    "ten": "Cháo sườn",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 40.0,
+    "protein": 1.5,
+    "carbohydrate": 8.0,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_15044",
+    "ten": "Cháo trai",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 49.0,
+    "protein": 2.2,
+    "carbohydrate": 8.4,
+    "chat_beo": 0.7
+  },
+  {
+    "ma": "VDD_15045",
+    "ten": "Chè bưởi",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 73.0,
+    "protein": 0.8,
+    "carbohydrate": 16.64,
+    "chat_beo": 0.41
+  },
+  {
+    "ma": "VDD_15046",
+    "ten": "Chè chuối",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 82.0,
+    "protein": 1.37,
+    "carbohydrate": 17.08,
+    "chat_beo": 0.87
+  },
+  {
+    "ma": "VDD_15047",
+    "ten": "Chè cốm",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 80.0,
+    "protein": 0.23,
+    "carbohydrate": 19.04,
+    "chat_beo": 0.32
+  },
+  {
+    "ma": "VDD_15048",
+    "ten": "Chè đỗ đen",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 79.0,
+    "protein": 1.21,
+    "carbohydrate": 18.02,
+    "chat_beo": 0.26
+  },
+  {
+    "ma": "VDD_15049",
+    "ten": "Chè đỗ đỏ",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 77.0,
+    "protein": 1.85,
+    "carbohydrate": 16.51,
+    "chat_beo": 0.39
+  },
+  {
+    "ma": "VDD_15050",
+    "ten": "Chè đỗ xanh",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 79.0,
+    "protein": 1.35,
+    "carbohydrate": 17.54,
+    "chat_beo": 0.39
+  },
+  {
+    "ma": "VDD_15051",
+    "ten": "Chè hạt sen",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 75.0,
+    "protein": 1.25,
+    "carbohydrate": 17.12,
+    "chat_beo": 0.13
+  },
+  {
+    "ma": "VDD_15052",
+    "ten": "Chè khoai sọ",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 83.0,
+    "protein": 0.78,
+    "carbohydrate": 19.05,
+    "chat_beo": 0.42
+  },
+  {
+    "ma": "VDD_15053",
+    "ten": "Chè ngô cốm",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 72.0,
+    "protein": 0.35,
+    "carbohydrate": 16.42,
+    "chat_beo": 0.6
+  },
+  {
+    "ma": "VDD_15054",
+    "ten": "Chè sắn",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 86.0,
+    "protein": 0.57,
+    "carbohydrate": 19.24,
+    "chat_beo": 0.73
+  },
+  {
+    "ma": "VDD_15055",
+    "ten": "Chè Thái",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 82.0,
+    "protein": 0.72,
+    "carbohydrate": 18.53,
+    "chat_beo": 0.51
+  },
+  {
+    "ma": "VDD_15056",
+    "ten": "Cơm rang",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 198.0,
+    "protein": 6.0,
+    "carbohydrate": 21.85,
+    "chat_beo": 9.65
+  },
+  {
+    "ma": "VDD_15057",
+    "ten": "Gà tần",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 131.0,
+    "protein": 6.7,
+    "carbohydrate": 9.4,
+    "chat_beo": 7.4
+  },
+  {
+    "ma": "VDD_15058",
+    "ten": "Miến lươn",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 73.0,
+    "protein": 2.4,
+    "carbohydrate": 9.92,
+    "chat_beo": 2.6
+  },
+  {
+    "ma": "VDD_15059",
+    "ten": "Miến ngan",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 65.0,
+    "protein": 2.0,
+    "carbohydrate": 8.96,
+    "chat_beo": 2.4
+  },
+  {
+    "ma": "VDD_15060",
+    "ten": "Mỳ vằn thắn",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 81.0,
+    "protein": 2.6,
+    "carbohydrate": 10.58,
+    "chat_beo": 3.1
+  },
+  {
+    "ma": "VDD_15061",
+    "ten": "Mỳ xào",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 139.0,
+    "protein": 5.7,
+    "carbohydrate": 13.41,
+    "chat_beo": 7.0
+  },
+  {
+    "ma": "VDD_15062",
+    "ten": "Nem lụi",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 183.0,
+    "protein": 6.7,
+    "carbohydrate": 9.07,
+    "chat_beo": 13.3
+  },
+  {
+    "ma": "VDD_15063",
+    "ten": "Nem rán",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 145.0,
+    "protein": 4.5,
+    "carbohydrate": 14.42,
+    "chat_beo": 7.7
+  },
+  {
+    "ma": "VDD_15064",
+    "ten": "Nộm tai lợn",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 119.0,
+    "protein": 6.6,
+    "carbohydrate": 8.85,
+    "chat_beo": 6.3
+  },
+  {
+    "ma": "VDD_15065",
+    "ten": "Phở bò chín",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 73.0,
+    "protein": 5.2,
+    "carbohydrate": 11.1,
+    "chat_beo": 0.9
+  },
+  {
+    "ma": "VDD_15066",
+    "ten": "Phở bò tái",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 67.0,
+    "protein": 4.3,
+    "carbohydrate": 11.8,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_15067",
+    "ten": "Phở gà",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 73.0,
+    "protein": 3.8,
+    "carbohydrate": 12.3,
+    "chat_beo": 1.0
+  },
+  {
+    "ma": "VDD_15068",
+    "ten": "Thịt xiên nướng",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 322.0,
+    "protein": 26.5,
+    "carbohydrate": 0.54,
+    "chat_beo": 23.8
+  },
+  {
+    "ma": "VDD_15069",
+    "ten": "Xôi đỗ xanh",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 230.0,
+    "protein": 5.5,
+    "carbohydrate": 51.0,
+    "chat_beo": 0.4
+  },
+  {
+    "ma": "VDD_15070",
+    "ten": "Xôi gấc",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 231.0,
+    "protein": 3.1,
+    "carbohydrate": 52.9,
+    "chat_beo": 0.8
+  },
+  {
+    "ma": "VDD_15071",
+    "ten": "Xôi lạc",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 246.0,
+    "protein": 4.2,
+    "carbohydrate": 47.5,
+    "chat_beo": 4.3
+  },
+  {
+    "ma": "VDD_15072",
+    "ten": "Xôi ngô",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 198.0,
+    "protein": 4.4,
+    "carbohydrate": 36.0,
+    "chat_beo": 4.0
+  },
+  {
+    "ma": "VDD_15073",
+    "ten": "Xôi xéo",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 254.0,
+    "protein": 4.3,
+    "carbohydrate": 50.9,
+    "chat_beo": 3.7
+  },
+  {
+    "ma": "VDD_15074",
+    "ten": "Muối vừng",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 1.0,
+    "protein": 18.11,
+    "carbohydrate": 13.77,
+    "chat_beo": 32.65
+  },
+  {
+    "ma": "VDD_15075",
+    "ten": "Cháo dinh dưỡng thịt bò",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 47.0,
+    "protein": 1.84,
+    "carbohydrate": 6.63,
+    "chat_beo": 1.5
+  },
+  {
+    "ma": "VDD_15076",
+    "ten": "Cháo dinh dưỡng tôm",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 47.0,
+    "protein": 1.84,
+    "carbohydrate": 6.63,
+    "chat_beo": 1.5
+  },
+  {
+    "ma": "VDD_15077",
+    "ten": "Bánh dày",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 156.0,
+    "protein": 3.3,
+    "carbohydrate": 28.71,
+    "chat_beo": 3.1
+  },
+  {
+    "ma": "VDD_15078",
+    "ten": "Xôi đỗ đen",
+    "nhom": "Thức ăn truyền thống",
+    "don_vi": "g",
+    "nang_luong": 230.0,
+    "protein": 5.5,
+    "carbohydrate": 51.0,
+    "chat_beo": 0.4
+  },
+  {
+    "ma": "VDD_2001",
+    "ten": "Củ ấu, tươi",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 119.0,
+    "protein": 3.6,
+    "carbohydrate": 25.0,
+    "chat_beo": 0.5
+  },
+  {
+    "ma": "VDD_2002",
+    "ten": "Củ cái, tươi",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 134.0,
+    "protein": 3.1,
+    "carbohydrate": 30.18,
+    "chat_beo": 0.12
+  },
+  {
+    "ma": "VDD_2004",
+    "ten": "Củ sắn, tươi",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 158.0,
+    "protein": 1.1,
+    "carbohydrate": 37.9,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_2004014",
+    "ten": "Củ sắn nướng",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 216.0,
+    "protein": 1.51,
+    "carbohydrate": 51.92,
+    "chat_beo": 0.27
+  },
+  {
+    "ma": "VDD_2005",
+    "ten": "Củ sắn dây, tươi",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 156.0,
+    "protein": 1.6,
+    "carbohydrate": 37.2,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_2005002",
+    "ten": "Củ sắn dây, luộc",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 152.0,
+    "protein": 1.55,
+    "carbohydrate": 36.12,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_2006",
+    "ten": "Củ súng, bóc vỏ, khô",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 359.0,
+    "protein": 16.1,
+    "carbohydrate": 72.6,
+    "chat_beo": 0.5
+  },
+  {
+    "ma": "VDD_2008",
+    "ten": "Khoai lang, tươi",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 124.0,
+    "protein": 0.8,
+    "carbohydrate": 29.8,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_2008002",
+    "ten": "Khoai lang, luộc",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 122.0,
+    "protein": 0.78,
+    "carbohydrate": 29.22,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_2008014",
+    "ten": "Khoai lang, nướng",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 170.0,
+    "protein": 1.1,
+    "carbohydrate": 40.82,
+    "chat_beo": 0.27
+  },
+  {
+    "ma": "VDD_2009",
+    "ten": "Khoai lang nghệ, tươi",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 119.0,
+    "protein": 1.2,
+    "carbohydrate": 27.9,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_2010",
+    "ten": "Khoai môn, tươi",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 113.0,
+    "protein": 1.5,
+    "carbohydrate": 26.4,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_2011",
+    "ten": "Khoai nước, tươi",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 106.0,
+    "protein": 1.0,
+    "carbohydrate": 25.3,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_2013",
+    "ten": "Khoai sọ, tươi",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 119.0,
+    "protein": 1.8,
+    "carbohydrate": 27.7,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_2013002",
+    "ten": "Khoai sọ, luộc",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 121.0,
+    "protein": 1.84,
+    "carbohydrate": 28.27,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_2014",
+    "ten": "Khoai tây, tươi",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 96.0,
+    "protein": 2.0,
+    "carbohydrate": 21.93,
+    "chat_beo": 0.07
+  },
+  {
+    "ma": "VDD_2015",
+    "ten": "Miến dong, khô",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 338.0,
+    "protein": 0.6,
+    "carbohydrate": 83.7,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_2017",
+    "ten": "Bột khoai lang",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 341.0,
+    "protein": 2.2,
+    "carbohydrate": 81.8,
+    "chat_beo": 0.5
+  },
+  {
+    "ma": "VDD_2019",
+    "ten": "Bột khoai tây (lọc)",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 346.0,
+    "protein": 1.0,
+    "carbohydrate": 84.85,
+    "chat_beo": 0.25
+  },
+  {
+    "ma": "VDD_2020",
+    "ten": "Bột sắn",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 341.0,
+    "protein": 2.4,
+    "carbohydrate": 81.8,
+    "chat_beo": 0.5
+  },
+  {
+    "ma": "VDD_2022",
+    "ten": "Khoai lang, khô",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 348.0,
+    "protein": 2.2,
+    "carbohydrate": 83.6,
+    "chat_beo": 0.5
+  },
+  {
+    "ma": "VDD_2023",
+    "ten": "Khoai tây, khô",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 343.0,
+    "protein": 6.6,
+    "carbohydrate": 78.5,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_2024",
+    "ten": "Khoai tây lát, chiên",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 550.0,
+    "protein": 2.2,
+    "carbohydrate": 55.6,
+    "chat_beo": 35.4
+  },
+  {
+    "ma": "VDD_2025",
+    "ten": "Sắn, củ, khô",
+    "nhom": "Khoai củ và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 352.0,
+    "protein": 3.0,
+    "carbohydrate": 83.3,
+    "chat_beo": 0.7
+  },
+  {
+    "ma": "VDD_3001",
+    "ten": "Cùi dừa già, tươi",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 385.0,
+    "protein": 4.8,
+    "carbohydrate": 10.4,
+    "chat_beo": 36.0
+  },
+  {
+    "ma": "VDD_3002",
+    "ten": "Cùi dừa non, tươi",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 54.0,
+    "protein": 3.5,
+    "carbohydrate": 6.1,
+    "chat_beo": 1.7
+  },
+  {
+    "ma": "VDD_3003",
+    "ten": "Đậu cô ve, hạt, khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 335.0,
+    "protein": 21.8,
+    "carbohydrate": 58.4,
+    "chat_beo": 1.6
+  },
+  {
+    "ma": "VDD_3004",
+    "ten": "Đậu đen, hạt, khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 341.0,
+    "protein": 24.2,
+    "carbohydrate": 57.3,
+    "chat_beo": 1.7
+  },
+  {
+    "ma": "VDD_3005",
+    "ten": "Đậu đũa, hạt, khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 338.0,
+    "protein": 23.7,
+    "carbohydrate": 56.2,
+    "chat_beo": 2.0
+  },
+  {
+    "ma": "VDD_3006",
+    "ten": "Đậu Hà lan, hạt, khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 342.0,
+    "protein": 22.2,
+    "carbohydrate": 60.1,
+    "chat_beo": 1.4
+  },
+  {
+    "ma": "VDD_3007",
+    "ten": "Đậu tương, đậu nành, hạt khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 418.0,
+    "protein": 34.0,
+    "carbohydrate": 29.1,
+    "chat_beo": 18.4
+  },
+  {
+    "ma": "VDD_3008",
+    "ten": "Đậu trắng (đậu tây), hạt, khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 341.0,
+    "protein": 23.2,
+    "carbohydrate": 57.4,
+    "chat_beo": 2.1
+  },
+  {
+    "ma": "VDD_3009",
+    "ten": "Đậu trứng cuốc, hạt, khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 340.0,
+    "protein": 25.8,
+    "carbohydrate": 54.8,
+    "chat_beo": 2.0
+  },
+  {
+    "ma": "VDD_3010",
+    "ten": "Đậu xanh (đậu tắt), hạt, khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 346.0,
+    "protein": 23.4,
+    "carbohydrate": 57.8,
+    "chat_beo": 2.4
+  },
+  {
+    "ma": "VDD_3011",
+    "ten": "Hạt dẻ to, khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 652.0,
+    "protein": 18.0,
+    "carbohydrate": 12.2,
+    "chat_beo": 59.0
+  },
+  {
+    "ma": "VDD_3012",
+    "ten": "Hạt dẻ to, tươi",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 223.0,
+    "protein": 4.2,
+    "carbohydrate": 49.07,
+    "chat_beo": 1.11
+  },
+  {
+    "ma": "VDD_3013",
+    "ten": "Hạt dẻ, khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 363.0,
+    "protein": 6.82,
+    "carbohydrate": 79.76,
+    "chat_beo": 1.81
+  },
+  {
+    "ma": "VDD_3014",
+    "ten": "Hạt đen, khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 486.0,
+    "protein": 17.3,
+    "carbohydrate": 39.0,
+    "chat_beo": 29.0
+  },
+  {
+    "ma": "VDD_3015",
+    "ten": "Hạt điều, khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 608.0,
+    "protein": 18.4,
+    "carbohydrate": 29.3,
+    "chat_beo": 46.3
+  },
+  {
+    "ma": "VDD_3016",
+    "ten": "Hạt mít, tươi",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 166.0,
+    "protein": 0.7,
+    "carbohydrate": 38.3,
+    "chat_beo": 1.1
+  },
+  {
+    "ma": "VDD_3017",
+    "ten": "Lạc hạt, khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 583.0,
+    "protein": 27.5,
+    "carbohydrate": 18.0,
+    "chat_beo": 44.5
+  },
+  {
+    "ma": "VDD_3018",
+    "ten": "Quả cọ, tươi",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 192.0,
+    "protein": 2.3,
+    "carbohydrate": 15.6,
+    "chat_beo": 13.4
+  },
+  {
+    "ma": "VDD_3019",
+    "ten": "Quả đại hái, tươi",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 440.0,
+    "protein": 20.0,
+    "carbohydrate": 4.6,
+    "chat_beo": 38.0
+  },
+  {
+    "ma": "VDD_3020",
+    "ten": "Vừng (đen, trắng), hạt, khô",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 582.0,
+    "protein": 20.1,
+    "carbohydrate": 21.1,
+    "chat_beo": 46.4
+  },
+  {
+    "ma": "VDD_3020011",
+    "ten": "Vừng rang",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 607.0,
+    "protein": 20.94,
+    "carbohydrate": 21.98,
+    "chat_beo": 48.33
+  },
+  {
+    "ma": "VDD_3021",
+    "ten": "Bột đậu tương, đã loại béo",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 331.0,
+    "protein": 49.0,
+    "carbohydrate": 31.5,
+    "chat_beo": 1.0
+  },
+  {
+    "ma": "VDD_3022",
+    "ten": "Bột đậu tương, rang chín",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 428.0,
+    "protein": 41.0,
+    "carbohydrate": 25.4,
+    "chat_beo": 18.0
+  },
+  {
+    "ma": "VDD_3023",
+    "ten": "Bột đậu xanh",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 363.0,
+    "protein": 24.6,
+    "carbohydrate": 60.4,
+    "chat_beo": 2.5
+  },
+  {
+    "ma": "VDD_3024",
+    "ten": "Bột lạc",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 583.0,
+    "protein": 27.5,
+    "carbohydrate": 17.1,
+    "chat_beo": 45.0
+  },
+  {
+    "ma": "VDD_3025",
+    "ten": "Đậu phụ, sống",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 97.0,
+    "protein": 10.9,
+    "carbohydrate": 1.1,
+    "chat_beo": 5.4
+  },
+  {
+    "ma": "VDD_3025002",
+    "ten": "Đậu phụ luộc",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 98.0,
+    "protein": 11.01,
+    "carbohydrate": 1.11,
+    "chat_beo": 5.45
+  },
+  {
+    "ma": "VDD_3026",
+    "ten": "Đậu phụ chúc, sống",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 415.0,
+    "protein": 50.2,
+    "carbohydrate": 6.8,
+    "chat_beo": 20.8
+  },
+  {
+    "ma": "VDD_3027",
+    "ten": "Đậu phụ, nướng",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 116.0,
+    "protein": 13.4,
+    "carbohydrate": 1.3,
+    "chat_beo": 6.4
+  },
+  {
+    "ma": "VDD_3028",
+    "ten": "Hạt bí đỏ, rang",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 528.0,
+    "protein": 35.1,
+    "carbohydrate": 25.3,
+    "chat_beo": 31.8
+  },
+  {
+    "ma": "VDD_3029",
+    "ten": "Hạt dưa hấu, rang",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 558.0,
+    "protein": 31.8,
+    "carbohydrate": 19.8,
+    "chat_beo": 39.1
+  },
+  {
+    "ma": "VDD_3030",
+    "ten": "Hạt điều khô, chiên dầu",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 585.0,
+    "protein": 18.3,
+    "carbohydrate": 17.1,
+    "chat_beo": 49.3
+  },
+  {
+    "ma": "VDD_3031",
+    "ten": "Sữa bột đậu nành",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 413.0,
+    "protein": 31.1,
+    "carbohydrate": 50.4,
+    "chat_beo": 9.7
+  },
+  {
+    "ma": "VDD_3032",
+    "ten": "Sữa đậu nành (100g đậu/lít)",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 29.0,
+    "protein": 3.1,
+    "carbohydrate": 0.5,
+    "chat_beo": 1.6
+  },
+  {
+    "ma": "VDD_3033",
+    "ten": "Tào phớ",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 46.0,
+    "protein": 3.8,
+    "carbohydrate": 4.7,
+    "chat_beo": 1.2
+  },
+  {
+    "ma": "VDD_3036002",
+    "ten": "Đậu ngự luộc",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 136.0,
+    "protein": 9.68,
+    "carbohydrate": 23.4,
+    "chat_beo": 0.4
+  },
+  {
+    "ma": "VDD_3038",
+    "ten": "Đậu phụ non Tứ Xuyên",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 97.0,
+    "protein": 10.9,
+    "carbohydrate": 1.1,
+    "chat_beo": 5.4
+  },
+  {
+    "ma": "VDD_3039002",
+    "ten": "Hạt sen tươi luộc",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 172.0,
+    "protein": 9.5,
+    "carbohydrate": 30.8,
+    "chat_beo": 1.17
+  },
+  {
+    "ma": "VDD_3041011",
+    "ten": "Hạt hướng dương rang",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 652.0,
+    "protein": 21.65,
+    "carbohydrate": 20.83,
+    "chat_beo": 53.6
+  },
+  {
+    "ma": "VDD_3042011",
+    "ten": "Hạt hạnh nhân rang",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 652.0,
+    "protein": 21.23,
+    "carbohydrate": 17.68,
+    "chat_beo": 55.17
+  },
+  {
+    "ma": "VDD_3043011",
+    "ten": "Hạt óc chó rang",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 703.0,
+    "protein": 15.23,
+    "carbohydrate": 13.71,
+    "chat_beo": 65.21
+  },
+  {
+    "ma": "VDD_3044011",
+    "ten": "Hạt macca rang",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 767.0,
+    "protein": 7.79,
+    "carbohydrate": 12.83,
+    "chat_beo": 76.08
+  },
+  {
+    "ma": "VDD_3046011",
+    "ten": "Hạt dẻ cười rang",
+    "nhom": "Hạt, quả giàu đạm, béo và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 610.0,
+    "protein": 21.05,
+    "carbohydrate": 28.28,
+    "chat_beo": 45.82
+  },
+  {
+    "ma": "VDD_4001",
+    "ten": "Quả bầu, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 18.0,
+    "protein": 0.6,
+    "carbohydrate": 3.88,
+    "chat_beo": 0.02
+  },
+  {
+    "ma": "VDD_4003",
+    "ten": "Quả bí ngô, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 29.0,
+    "protein": 0.3,
+    "carbohydrate": 6.83,
+    "chat_beo": 0.07
+  },
+  {
+    "ma": "VDD_4003002",
+    "ten": "Bí ngô, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 35.0,
+    "protein": 0.34,
+    "carbohydrate": 7.75,
+    "chat_beo": 0.34
+  },
+  {
+    "ma": "VDD_4004",
+    "ten": "Quả cà bát, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 28.0,
+    "protein": 1.2,
+    "carbohydrate": 5.57,
+    "chat_beo": 0.13
+  },
+  {
+    "ma": "VDD_4004002",
+    "ten": "Cà bát, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 36.0,
+    "protein": 1.52,
+    "carbohydrate": 7.22,
+    "chat_beo": 0.13
+  },
+  {
+    "ma": "VDD_4005",
+    "ten": "Quả cà chua, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 24.0,
+    "protein": 0.6,
+    "carbohydrate": 4.77,
+    "chat_beo": 0.23
+  },
+  {
+    "ma": "VDD_4007",
+    "ten": "Củ cà rốt, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 44.0,
+    "protein": 1.5,
+    "carbohydrate": 9.03,
+    "chat_beo": 0.17
+  },
+  {
+    "ma": "VDD_4007002",
+    "ten": "Cà rốt (củ đỏ, vàng), luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 47.0,
+    "protein": 1.6,
+    "carbohydrate": 9.79,
+    "chat_beo": 0.21
+  },
+  {
+    "ma": "VDD_4008",
+    "ten": "Củ cà rốt, khô",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 330.0,
+    "protein": 9.2,
+    "carbohydrate": 70.0,
+    "chat_beo": 1.5
+  },
+  {
+    "ma": "VDD_4009002",
+    "ten": "Cà tím, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 37.0,
+    "protein": 1.27,
+    "carbohydrate": 7.59,
+    "chat_beo": 0.13
+  },
+  {
+    "ma": "VDD_4010",
+    "ten": "Cải bắp trắng, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 36.0,
+    "protein": 1.8,
+    "carbohydrate": 6.91,
+    "chat_beo": 0.09
+  },
+  {
+    "ma": "VDD_4010002",
+    "ten": "Cải bắp, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 41.0,
+    "protein": 1.96,
+    "carbohydrate": 7.61,
+    "chat_beo": 0.33
+  },
+  {
+    "ma": "VDD_4011",
+    "ten": "Cải bắp đỏ, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 61.0,
+    "protein": 1.9,
+    "carbohydrate": 13.0,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_4011002",
+    "ten": "Cải bắp đỏ, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 67.0,
+    "protein": 2.07,
+    "carbohydrate": 14.13,
+    "chat_beo": 0.22
+  },
+  {
+    "ma": "VDD_4012",
+    "ten": "Cải bắp trắng, khô",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 301.0,
+    "protein": 18.0,
+    "carbohydrate": 53.7,
+    "chat_beo": 1.6
+  },
+  {
+    "ma": "VDD_4014",
+    "ten": "Cải soong, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 22.0,
+    "protein": 2.1,
+    "carbohydrate": 3.33,
+    "chat_beo": 0.07
+  },
+  {
+    "ma": "VDD_4015",
+    "ten": "Cải thìa (cải trắng), tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 24.0,
+    "protein": 1.4,
+    "carbohydrate": 4.26,
+    "chat_beo": 0.14
+  },
+  {
+    "ma": "VDD_4015002",
+    "ten": "Cải thìa (cải trắng), luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 28.0,
+    "protein": 1.57,
+    "carbohydrate": 4.94,
+    "chat_beo": 0.22
+  },
+  {
+    "ma": "VDD_4016",
+    "ten": "Cải xanh, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 23.0,
+    "protein": 1.7,
+    "carbohydrate": 3.76,
+    "chat_beo": 0.14
+  },
+  {
+    "ma": "VDD_4016002",
+    "ten": "Cải xanh, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 26.0,
+    "protein": 1.81,
+    "carbohydrate": 4.15,
+    "chat_beo": 0.21
+  },
+  {
+    "ma": "VDD_4018",
+    "ten": "Cần tây, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 54.0,
+    "protein": 3.7,
+    "carbohydrate": 9.44,
+    "chat_beo": 0.16
+  },
+  {
+    "ma": "VDD_4019",
+    "ten": "Chuối xanh, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 78.0,
+    "protein": 1.2,
+    "carbohydrate": 17.48,
+    "chat_beo": 0.32
+  },
+  {
+    "ma": "VDD_4019002",
+    "ten": "Chuối xanh, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 64.0,
+    "protein": 1.0,
+    "carbohydrate": 14.83,
+    "chat_beo": 0.08
+  },
+  {
+    "ma": "VDD_4020002",
+    "ten": "Củ cải đỏ, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 63.0,
+    "protein": 1.51,
+    "carbohydrate": 13.6,
+    "chat_beo": 0.23
+  },
+  {
+    "ma": "VDD_4021",
+    "ten": "Củ cải trắng, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 27.0,
+    "protein": 1.5,
+    "carbohydrate": 5.11,
+    "chat_beo": 0.09
+  },
+  {
+    "ma": "VDD_4021002",
+    "ten": "Củ cải trắng, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 33.0,
+    "protein": 1.74,
+    "carbohydrate": 6.05,
+    "chat_beo": 0.23
+  },
+  {
+    "ma": "VDD_4022",
+    "ten": "Củ cải trắng, khô",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 290.0,
+    "protein": 17.6,
+    "carbohydrate": 51.6,
+    "chat_beo": 1.5
+  },
+  {
+    "ma": "VDD_4027",
+    "ten": "Dưa chuột, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 18.0,
+    "protein": 0.8,
+    "carbohydrate": 3.61,
+    "chat_beo": 0.09
+  },
+  {
+    "ma": "VDD_4029002",
+    "ten": "Đậu cô ve, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 85.0,
+    "protein": 5.38,
+    "carbohydrate": 15.38,
+    "chat_beo": 0.22
+  },
+  {
+    "ma": "VDD_4030",
+    "ten": "Đậu đũa, quả, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 67.0,
+    "protein": 6.0,
+    "carbohydrate": 9.99,
+    "chat_beo": 0.31
+  },
+  {
+    "ma": "VDD_4030002",
+    "ten": "Đậu đũa, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 68.0,
+    "protein": 6.12,
+    "carbohydrate": 10.51,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_4031",
+    "ten": "Đậu Hà Lan, quả, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 75.0,
+    "protein": 6.5,
+    "carbohydrate": 11.71,
+    "chat_beo": 0.29
+  },
+  {
+    "ma": "VDD_4032",
+    "ten": "Đậu rồng, quả non, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 40.0,
+    "protein": 1.9,
+    "carbohydrate": 7.9,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_4034",
+    "ten": "Quả gấc, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 129.0,
+    "protein": 2.1,
+    "carbohydrate": 12.3,
+    "chat_beo": 7.9
+  },
+  {
+    "ma": "VDD_4035",
+    "ten": "Giá đậu tương, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 82.0,
+    "protein": 7.7,
+    "carbohydrate": 8.7,
+    "chat_beo": 1.8
+  },
+  {
+    "ma": "VDD_4036",
+    "ten": "Giá đậu xanh, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 52.0,
+    "protein": 5.5,
+    "carbohydrate": 7.17,
+    "chat_beo": 0.13
+  },
+  {
+    "ma": "VDD_4036002",
+    "ten": "Giá đậu xanh, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 58.0,
+    "protein": 6.04,
+    "carbohydrate": 8.02,
+    "chat_beo": 0.22
+  },
+  {
+    "ma": "VDD_4037",
+    "ten": "Hành củ, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 29.0,
+    "protein": 1.3,
+    "carbohydrate": 5.22,
+    "chat_beo": 0.28
+  },
+  {
+    "ma": "VDD_4039",
+    "ten": "Hành tây, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 45.0,
+    "protein": 1.8,
+    "carbohydrate": 9.29,
+    "chat_beo": 0.11
+  },
+  {
+    "ma": "VDD_4040",
+    "ten": "Hạt sen, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 164.0,
+    "protein": 9.5,
+    "carbohydrate": 30.3,
+    "chat_beo": 0.5
+  },
+  {
+    "ma": "VDD_4041",
+    "ten": "Hạt sen, khô",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 342.0,
+    "protein": 20.0,
+    "carbohydrate": 60.2,
+    "chat_beo": 2.4
+  },
+  {
+    "ma": "VDD_4042",
+    "ten": "Hẹ lá, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 21.0,
+    "protein": 2.2,
+    "carbohydrate": 2.49,
+    "chat_beo": 0.21
+  },
+  {
+    "ma": "VDD_4045",
+    "ten": "Quả khế, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 26.0,
+    "protein": 0.6,
+    "carbohydrate": 5.47,
+    "chat_beo": 0.23
+  },
+  {
+    "ma": "VDD_4051",
+    "ten": "Măng tre, khô",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 301.0,
+    "protein": 13.0,
+    "carbohydrate": 57.5,
+    "chat_beo": 2.1
+  },
+  {
+    "ma": "VDD_4052",
+    "ten": "Măng tây, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 24.0,
+    "protein": 2.2,
+    "carbohydrate": 3.36,
+    "chat_beo": 0.14
+  },
+  {
+    "ma": "VDD_4053",
+    "ten": "Măng tre, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 31.0,
+    "protein": 1.7,
+    "carbohydrate": 5.59,
+    "chat_beo": 0.21
+  },
+  {
+    "ma": "VDD_4054",
+    "ten": "Mướp, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 18.0,
+    "protein": 0.9,
+    "carbohydrate": 3.36,
+    "chat_beo": 0.14
+  },
+  {
+    "ma": "VDD_4054002",
+    "ten": "Mướp, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 26.0,
+    "protein": 1.25,
+    "carbohydrate": 4.86,
+    "chat_beo": 0.14
+  },
+  {
+    "ma": "VDD_4055002",
+    "ten": "Mướp đắng, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 21.0,
+    "protein": 0.91,
+    "carbohydrate": 4.14,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_4058",
+    "ten": "Ngô bao tử, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 42.0,
+    "protein": 2.2,
+    "carbohydrate": 7.8,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_4059",
+    "ten": "Ngó sen, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 65.0,
+    "protein": 1.0,
+    "carbohydrate": 15.13,
+    "chat_beo": 0.07
+  },
+  {
+    "ma": "VDD_4061",
+    "ten": "Ớt đỏ to, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 31.0,
+    "protein": 0.99,
+    "carbohydrate": 6.04,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_4063",
+    "ten": "Ớt xanh to, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 31.0,
+    "protein": 1.3,
+    "carbohydrate": 6.07,
+    "chat_beo": 0.13
+  },
+  {
+    "ma": "VDD_4066",
+    "ten": "Rau bí, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 26.0,
+    "protein": 2.7,
+    "carbohydrate": 3.12,
+    "chat_beo": 0.28
+  },
+  {
+    "ma": "VDD_4066002",
+    "ten": "Rau bí, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 27.0,
+    "protein": 2.84,
+    "carbohydrate": 3.58,
+    "chat_beo": 0.11
+  },
+  {
+    "ma": "VDD_4067",
+    "ten": "Rau câu, khô",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 281.0,
+    "protein": 11.2,
+    "carbohydrate": 56.6,
+    "chat_beo": 1.1
+  },
+  {
+    "ma": "VDD_4068",
+    "ten": "Rau câu, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 45.0,
+    "protein": 1.9,
+    "carbohydrate": 9.1,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_4069",
+    "ten": "Rau diếp, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 15.0,
+    "protein": 1.2,
+    "carbohydrate": 2.39,
+    "chat_beo": 0.11
+  },
+  {
+    "ma": "VDD_4070",
+    "ten": "Rau đay, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 31.0,
+    "protein": 2.8,
+    "carbohydrate": 4.52,
+    "chat_beo": 0.18
+  },
+  {
+    "ma": "VDD_4072",
+    "ten": "Rau giền cơm, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 27.0,
+    "protein": 3.4,
+    "carbohydrate": 2.69,
+    "chat_beo": 0.31
+  },
+  {
+    "ma": "VDD_4072002",
+    "ten": "Rau giền cơm, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 29.0,
+    "protein": 3.47,
+    "carbohydrate": 3.06,
+    "chat_beo": 0.31
+  },
+  {
+    "ma": "VDD_4073",
+    "ten": "Rau giền đỏ, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 47.0,
+    "protein": 3.3,
+    "carbohydrate": 7.79,
+    "chat_beo": 0.31
+  },
+  {
+    "ma": "VDD_4073002",
+    "ten": "Rau giền đỏ, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 48.0,
+    "protein": 3.37,
+    "carbohydrate": 7.96,
+    "chat_beo": 0.31
+  },
+  {
+    "ma": "VDD_4074",
+    "ten": "Rau giền trắng, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 48.0,
+    "protein": 3.2,
+    "carbohydrate": 7.8,
+    "chat_beo": 0.4
+  },
+  {
+    "ma": "VDD_4074002",
+    "ten": "Rau giền trắng, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 49.0,
+    "protein": 3.27,
+    "carbohydrate": 7.96,
+    "chat_beo": 0.41
+  },
+  {
+    "ma": "VDD_4075",
+    "ten": "Rau húng, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 34.0,
+    "protein": 2.2,
+    "carbohydrate": 5.08,
+    "chat_beo": 0.52
+  },
+  {
+    "ma": "VDD_4076",
+    "ten": "Rau khoai lang, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 28.0,
+    "protein": 2.6,
+    "carbohydrate": 3.99,
+    "chat_beo": 0.21
+  },
+  {
+    "ma": "VDD_4081",
+    "ten": "Rau mùi, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 22.0,
+    "protein": 2.6,
+    "carbohydrate": 2.17,
+    "chat_beo": 0.33
+  },
+  {
+    "ma": "VDD_4082",
+    "ten": "Rau mùi tàu, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 30.0,
+    "protein": 2.1,
+    "carbohydrate": 4.25,
+    "chat_beo": 0.55
+  },
+  {
+    "ma": "VDD_4083",
+    "ten": "Rau muống,  tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 28.0,
+    "protein": 3.2,
+    "carbohydrate": 3.26,
+    "chat_beo": 0.24
+  },
+  {
+    "ma": "VDD_4084",
+    "ten": "Rau muống, khô",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 293.0,
+    "protein": 34.2,
+    "carbohydrate": 35.0,
+    "chat_beo": 1.8
+  },
+  {
+    "ma": "VDD_4087",
+    "ten": "Rau ngót, khô",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 299.0,
+    "protein": 32.2,
+    "carbohydrate": 36.8,
+    "chat_beo": 2.6
+  },
+  {
+    "ma": "VDD_4090",
+    "ten": "Rau sà lách, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 18.0,
+    "protein": 1.5,
+    "carbohydrate": 2.43,
+    "chat_beo": 0.27
+  },
+  {
+    "ma": "VDD_4096",
+    "ten": "Củ su hào, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 44.0,
+    "protein": 2.8,
+    "carbohydrate": 7.93,
+    "chat_beo": 0.07
+  },
+  {
+    "ma": "VDD_4097",
+    "ten": "Củ su hào, khô",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 311.0,
+    "protein": 20.0,
+    "carbohydrate": 54.6,
+    "chat_beo": 1.4
+  },
+  {
+    "ma": "VDD_4098",
+    "ten": "Quả su su, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 23.0,
+    "protein": 0.8,
+    "carbohydrate": 4.6,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_4099",
+    "ten": "Súp lơ trắng, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 34.0,
+    "protein": 2.5,
+    "carbohydrate": 5.65,
+    "chat_beo": 0.15
+  },
+  {
+    "ma": "VDD_4100",
+    "ten": "Súp lơ xanh, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 39.0,
+    "protein": 2.95,
+    "carbohydrate": 6.08,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_4100002",
+    "ten": "Súp lơ xanh, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 34.0,
+    "protein": 2.57,
+    "carbohydrate": 5.29,
+    "chat_beo": 0.26
+  },
+  {
+    "ma": "VDD_4101",
+    "ten": "Thìa là, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 47.0,
+    "protein": 2.6,
+    "carbohydrate": 6.94,
+    "chat_beo": 0.96
+  },
+  {
+    "ma": "VDD_4103",
+    "ten": "Tỏi ta, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 126.0,
+    "protein": 6.0,
+    "carbohydrate": 24.65,
+    "chat_beo": 0.35
+  },
+  {
+    "ma": "VDD_4105",
+    "ten": "Trám đen, quả chín, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 134.0,
+    "protein": 2.5,
+    "carbohydrate": 8.5,
+    "chat_beo": 10.0
+  },
+  {
+    "ma": "VDD_4106",
+    "ten": "Trám xanh, trám trắng, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 56.0,
+    "protein": 1.2,
+    "carbohydrate": 9.3,
+    "chat_beo": 1.6
+  },
+  {
+    "ma": "VDD_4108",
+    "ten": "Rau cải ngọt, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 17.0,
+    "protein": 1.4,
+    "carbohydrate": 2.62,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_4108002",
+    "ten": "Cải ngọt, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 19.0,
+    "protein": 1.57,
+    "carbohydrate": 2.94,
+    "chat_beo": 0.11
+  },
+  {
+    "ma": "VDD_4110",
+    "ten": "Ngọn su su, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 24.0,
+    "protein": 3.3,
+    "carbohydrate": 2.5,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_4118",
+    "ten": "Dưa chuột, muối",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 17.0,
+    "protein": 0.8,
+    "carbohydrate": 3.06,
+    "chat_beo": 0.14
+  },
+  {
+    "ma": "VDD_4123",
+    "ten": "Men bia, khô",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 367.0,
+    "protein": 52.5,
+    "carbohydrate": 32.0,
+    "chat_beo": 3.2
+  },
+  {
+    "ma": "VDD_4124",
+    "ten": "Men bia, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 103.0,
+    "protein": 16.2,
+    "carbohydrate": 6.5,
+    "chat_beo": 1.3
+  },
+  {
+    "ma": "VDD_4125",
+    "ten": "Mộc nhĩ, khô",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 332.0,
+    "protein": 10.6,
+    "carbohydrate": 72.0,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_4126",
+    "ten": "Nấm hương, khô",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 342.0,
+    "protein": 36.0,
+    "carbohydrate": 40.5,
+    "chat_beo": 4.0
+  },
+  {
+    "ma": "VDD_4127",
+    "ten": "Nấm hương, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 51.0,
+    "protein": 5.5,
+    "carbohydrate": 6.1,
+    "chat_beo": 0.5
+  },
+  {
+    "ma": "VDD_4128",
+    "ten": "Nấm mỡ (Nấm tây), tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 37.0,
+    "protein": 4.0,
+    "carbohydrate": 4.5,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_4129",
+    "ten": "Nấm rơm, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 61.0,
+    "protein": 3.6,
+    "carbohydrate": 4.5,
+    "chat_beo": 3.2
+  },
+  {
+    "ma": "VDD_4130",
+    "ten": "Nấm thường, tươi",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 48.0,
+    "protein": 4.6,
+    "carbohydrate": 5.7,
+    "chat_beo": 0.8
+  },
+  {
+    "ma": "VDD_4133",
+    "ten": "Nấm kim châm",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 44.0,
+    "protein": 2.66,
+    "carbohydrate": 7.81,
+    "chat_beo": 0.29
+  },
+  {
+    "ma": "VDD_4134",
+    "ten": "Cải ngồng",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 17.0,
+    "protein": 1.5,
+    "carbohydrate": 2.18,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_4134002",
+    "ten": "Cải ngồng, luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 18.0,
+    "protein": 1.6,
+    "carbohydrate": 2.32,
+    "chat_beo": 0.21
+  },
+  {
+    "ma": "VDD_4135",
+    "ten": "Rau cải chíp",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 17.0,
+    "protein": 1.5,
+    "carbohydrate": 2.18,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_4135002",
+    "ten": "Rau cải chíp luộc",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 17.0,
+    "protein": 1.5,
+    "carbohydrate": 2.18,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_4139",
+    "ten": "Rong biển",
+    "nhom": "Rau, quả, củ dùng làm rau",
+    "don_vi": "g",
+    "nang_luong": 700.0,
+    "protein": 20.0,
+    "carbohydrate": 20.0,
+    "chat_beo": 60.0
+  },
+  {
+    "ma": "VDD_5002",
+    "ten": "Cam, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 43.0,
+    "protein": 0.9,
+    "carbohydrate": 9.74,
+    "chat_beo": 0.06
+  },
+  {
+    "ma": "VDD_5003",
+    "ten": "Chanh, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 29.0,
+    "protein": 0.9,
+    "carbohydrate": 5.96,
+    "chat_beo": 0.14
+  },
+  {
+    "ma": "VDD_5006",
+    "ten": "Chuối tây, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 66.0,
+    "protein": 0.9,
+    "carbohydrate": 15.0,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_5007",
+    "ten": "Chuối tiêu, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 100.0,
+    "protein": 1.5,
+    "carbohydrate": 23.0,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_5009",
+    "ten": "Dâu tây, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 59.0,
+    "protein": 1.8,
+    "carbohydrate": 12.1,
+    "chat_beo": 0.4
+  },
+  {
+    "ma": "VDD_5010",
+    "ten": "Dưa bở, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 21.0,
+    "protein": 0.5,
+    "carbohydrate": 4.3,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_5011",
+    "ten": "Dưa hấu, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 18.0,
+    "protein": 1.2,
+    "carbohydrate": 2.8,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_5012",
+    "ten": "Dưa hồng, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 19.0,
+    "protein": 0.3,
+    "carbohydrate": 4.1,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_5015",
+    "ten": "Dứa tây, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 40.0,
+    "protein": 0.5,
+    "carbohydrate": 9.23,
+    "chat_beo": 0.07
+  },
+  {
+    "ma": "VDD_5016",
+    "ten": "Đào, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 37.0,
+    "protein": 0.9,
+    "carbohydrate": 7.8,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_5017",
+    "ten": "Đu đủ chín, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 38.0,
+    "protein": 1.0,
+    "carbohydrate": 8.19,
+    "chat_beo": 0.11
+  },
+  {
+    "ma": "VDD_5020",
+    "ten": "Hồng đỏ, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 38.0,
+    "protein": 0.7,
+    "carbohydrate": 8.6,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_5022",
+    "ten": "Hồng xiêm, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 58.0,
+    "protein": 0.5,
+    "carbohydrate": 12.5,
+    "chat_beo": 0.7
+  },
+  {
+    "ma": "VDD_5023",
+    "ten": "Lê, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 48.0,
+    "protein": 0.7,
+    "carbohydrate": 10.8,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_5024",
+    "ten": "Lựu, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 79.0,
+    "protein": 0.6,
+    "carbohydrate": 18.85,
+    "chat_beo": 0.15
+  },
+  {
+    "ma": "VDD_5027",
+    "ten": "Mận tím, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 23.0,
+    "protein": 0.6,
+    "carbohydrate": 4.6,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_5028",
+    "ten": "Mít dai, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 54.0,
+    "protein": 0.6,
+    "carbohydrate": 12.41,
+    "chat_beo": 0.19
+  },
+  {
+    "ma": "VDD_5031",
+    "ten": "Mơ, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 50.0,
+    "protein": 0.9,
+    "carbohydrate": 11.03,
+    "chat_beo": 0.27
+  },
+  {
+    "ma": "VDD_5032",
+    "ten": "Mơ, khô",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 290.0,
+    "protein": 3.0,
+    "carbohydrate": 66.9,
+    "chat_beo": 1.1
+  },
+  {
+    "ma": "VDD_5033",
+    "ten": "Muỗm, quéo, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 69.0,
+    "protein": 0.6,
+    "carbohydrate": 15.7,
+    "chat_beo": 0.4
+  },
+  {
+    "ma": "VDD_5034",
+    "ten": "Na, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 69.0,
+    "protein": 1.6,
+    "carbohydrate": 15.1,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_5036",
+    "ten": "Nhãn, khô",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 292.0,
+    "protein": 4.3,
+    "carbohydrate": 67.6,
+    "chat_beo": 0.5
+  },
+  {
+    "ma": "VDD_5037",
+    "ten": "Nho ngọt, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 71.0,
+    "protein": 0.4,
+    "carbohydrate": 16.99,
+    "chat_beo": 0.11
+  },
+  {
+    "ma": "VDD_5040",
+    "ten": "Ổi, quả chín, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 61.0,
+    "protein": 0.6,
+    "carbohydrate": 12.94,
+    "chat_beo": 0.76
+  },
+  {
+    "ma": "VDD_5041",
+    "ten": "Quả bơ vỏ tím, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 76.0,
+    "protein": 1.8,
+    "carbohydrate": 3.2,
+    "chat_beo": 6.2
+  },
+  {
+    "ma": "VDD_5042",
+    "ten": "Quả bơ vỏ xanh, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 103.0,
+    "protein": 1.9,
+    "carbohydrate": 2.8,
+    "chat_beo": 9.4
+  },
+  {
+    "ma": "VDD_5045",
+    "ten": "Quả trứng gà, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 106.0,
+    "protein": 4.3,
+    "carbohydrate": 21.3,
+    "chat_beo": 0.4
+  },
+  {
+    "ma": "VDD_5048",
+    "ten": "Sầu riêng, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 138.0,
+    "protein": 2.5,
+    "carbohydrate": 28.3,
+    "chat_beo": 1.6
+  },
+  {
+    "ma": "VDD_5051",
+    "ten": "Táo tây, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 50.0,
+    "protein": 0.5,
+    "carbohydrate": 11.71,
+    "chat_beo": 0.09
+  },
+  {
+    "ma": "VDD_5052",
+    "ten": "Vải, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 49.0,
+    "protein": 0.7,
+    "carbohydrate": 10.75,
+    "chat_beo": 0.35
+  },
+  {
+    "ma": "VDD_5053",
+    "ten": "Vải, khô",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 264.0,
+    "protein": 3.0,
+    "carbohydrate": 58.6,
+    "chat_beo": 1.9
+  },
+  {
+    "ma": "VDD_5055",
+    "ten": "Xoài chín, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 69.0,
+    "protein": 0.6,
+    "carbohydrate": 15.9,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_5056",
+    "ten": "Quả kiwi, tươi",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 68.0,
+    "protein": 1.14,
+    "carbohydrate": 14.66,
+    "chat_beo": 0.52
+  },
+  {
+    "ma": "VDD_5058",
+    "ten": "Táo mèo",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 92.0,
+    "protein": 1.94,
+    "carbohydrate": 20.65,
+    "chat_beo": 0.17
+  },
+  {
+    "ma": "VDD_5060",
+    "ten": "Dưa lưới",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 38.0,
+    "protein": 0.84,
+    "carbohydrate": 8.16,
+    "chat_beo": 0.19
+  },
+  {
+    "ma": "VDD_5061",
+    "ten": "Măng cụt",
+    "nhom": "Quả chín",
+    "don_vi": "g",
+    "nang_luong": 65.0,
+    "protein": 0.6,
+    "carbohydrate": 14.4,
+    "chat_beo": 0.6
+  },
+  {
+    "ma": "VDD_6001",
+    "ten": "Bơ",
+    "nhom": "Dầu, mỡ, bơ",
+    "don_vi": "g",
+    "nang_luong": 756.0,
+    "protein": 0.5,
+    "carbohydrate": 0.5,
+    "chat_beo": 83.5
+  },
+  {
+    "ma": "VDD_6005",
+    "ten": "Bơ thực vật",
+    "nhom": "Dầu, mỡ, bơ",
+    "don_vi": "g",
+    "nang_luong": 729.0,
+    "protein": 0.5,
+    "carbohydrate": 0.1,
+    "chat_beo": 80.7
+  },
+  {
+    "ma": "VDD_7005",
+    "ten": "Thịt bò, lưng, nạc, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 121.0,
+    "protein": 23.07,
+    "carbohydrate": 0.1,
+    "chat_beo": 3.16
+  },
+  {
+    "ma": "VDD_7006",
+    "ten": "Thịt bò, lưng, nạc và mỡ, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 174.0,
+    "protein": 21.53,
+    "carbohydrate": 0.7,
+    "chat_beo": 9.49
+  },
+  {
+    "ma": "VDD_7014",
+    "ten": "Thịt gà tây, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 218.0,
+    "protein": 20.06,
+    "carbohydrate": 0.04,
+    "chat_beo": 15.3
+  },
+  {
+    "ma": "VDD_7023",
+    "ten": "Thịt trâu, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 97.0,
+    "protein": 20.39,
+    "carbohydrate": 0.89,
+    "chat_beo": 1.37
+  },
+  {
+    "ma": "VDD_7029",
+    "ten": "Bầu dục bò, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 67.0,
+    "protein": 12.5,
+    "carbohydrate": 0.3,
+    "chat_beo": 1.8
+  },
+  {
+    "ma": "VDD_7029002",
+    "ten": "Bầu dục bò, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 91.0,
+    "protein": 16.89,
+    "carbohydrate": 0.41,
+    "chat_beo": 2.43
+  },
+  {
+    "ma": "VDD_7030",
+    "ten": "Bầu dục lợn, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 81.0,
+    "protein": 13.0,
+    "carbohydrate": 0.3,
+    "chat_beo": 3.1
+  },
+  {
+    "ma": "VDD_7030002",
+    "ten": "Bầu dục lợn, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 110.0,
+    "protein": 17.57,
+    "carbohydrate": 0.41,
+    "chat_beo": 4.19
+  },
+  {
+    "ma": "VDD_7039",
+    "ten": "Gan bò, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 110.0,
+    "protein": 17.4,
+    "carbohydrate": 3.0,
+    "chat_beo": 3.1
+  },
+  {
+    "ma": "VDD_7040",
+    "ten": "Gan gà, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 111.0,
+    "protein": 18.2,
+    "carbohydrate": 2.0,
+    "chat_beo": 3.4
+  },
+  {
+    "ma": "VDD_7040002",
+    "ten": "Gan gà, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 155.0,
+    "protein": 25.28,
+    "carbohydrate": 2.78,
+    "chat_beo": 4.72
+  },
+  {
+    "ma": "VDD_7041",
+    "ten": "Gan lợn, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 116.0,
+    "protein": 18.8,
+    "carbohydrate": 2.0,
+    "chat_beo": 3.6
+  },
+  {
+    "ma": "VDD_7041002",
+    "ten": "Gan lợn, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 150.0,
+    "protein": 24.42,
+    "carbohydrate": 2.6,
+    "chat_beo": 4.68
+  },
+  {
+    "ma": "VDD_7042",
+    "ten": "Gan vịt, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 122.0,
+    "protein": 17.1,
+    "carbohydrate": 2.8,
+    "chat_beo": 4.7
+  },
+  {
+    "ma": "VDD_7042002",
+    "ten": "Gan vịt, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 156.0,
+    "protein": 21.92,
+    "carbohydrate": 3.59,
+    "chat_beo": 6.03
+  },
+  {
+    "ma": "VDD_7043006",
+    "ten": "Thịt bò, gân, kho/om",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 175.0,
+    "protein": 21.05,
+    "carbohydrate": 7.02,
+    "chat_beo": 7.02
+  },
+  {
+    "ma": "VDD_7044",
+    "ten": "Lưỡi bò, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 164.0,
+    "protein": 13.6,
+    "carbohydrate": 0.2,
+    "chat_beo": 12.1
+  },
+  {
+    "ma": "VDD_7044002",
+    "ten": "Lưỡi bò, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 234.0,
+    "protein": 19.43,
+    "carbohydrate": 0.29,
+    "chat_beo": 17.29
+  },
+  {
+    "ma": "VDD_7045",
+    "ten": "Lưỡi lợn, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 178.0,
+    "protein": 14.2,
+    "carbohydrate": 1.4,
+    "chat_beo": 12.8
+  },
+  {
+    "ma": "VDD_7045002",
+    "ten": "Lưỡi lợn, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 254.0,
+    "protein": 20.29,
+    "carbohydrate": 2.0,
+    "chat_beo": 18.29
+  },
+  {
+    "ma": "VDD_7046",
+    "ten": "Lòng lợn (ruột già), tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 167.0,
+    "protein": 6.9,
+    "carbohydrate": 0.8,
+    "chat_beo": 15.1
+  },
+  {
+    "ma": "VDD_7047",
+    "ten": "Lòng lợn (ruột non), tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 44.0,
+    "protein": 7.2,
+    "carbohydrate": 0.8,
+    "chat_beo": 1.3
+  },
+  {
+    "ma": "VDD_7047002",
+    "ten": "Lòng lợn (ruột non), luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 55.0,
+    "protein": 9.0,
+    "carbohydrate": 1.0,
+    "chat_beo": 1.63
+  },
+  {
+    "ma": "VDD_7048",
+    "ten": "Mề gà, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 99.0,
+    "protein": 21.3,
+    "carbohydrate": 0.6,
+    "chat_beo": 1.3
+  },
+  {
+    "ma": "VDD_7048002",
+    "ten": "Mề gà, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 127.0,
+    "protein": 27.31,
+    "carbohydrate": 0.77,
+    "chat_beo": 1.67
+  },
+  {
+    "ma": "VDD_7049",
+    "ten": "Óc bò, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 124.0,
+    "protein": 9.0,
+    "carbohydrate": 0.5,
+    "chat_beo": 9.5
+  },
+  {
+    "ma": "VDD_7049002",
+    "ten": "Óc bò, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 134.0,
+    "protein": 9.78,
+    "carbohydrate": 0.54,
+    "chat_beo": 10.33
+  },
+  {
+    "ma": "VDD_7050",
+    "ten": "Óc lợn, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 123.0,
+    "protein": 9.0,
+    "carbohydrate": 0.4,
+    "chat_beo": 9.5
+  },
+  {
+    "ma": "VDD_7050002",
+    "ten": "Óc lợn, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 134.0,
+    "protein": 9.78,
+    "carbohydrate": 0.43,
+    "chat_beo": 10.33
+  },
+  {
+    "ma": "VDD_7054",
+    "ten": "Tai lợn, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 126.0,
+    "protein": 21.0,
+    "carbohydrate": 1.3,
+    "chat_beo": 4.1
+  },
+  {
+    "ma": "VDD_7054002",
+    "ten": "Tai lợn, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 126.0,
+    "protein": 21.0,
+    "carbohydrate": 1.3,
+    "chat_beo": 4.1
+  },
+  {
+    "ma": "VDD_7055",
+    "ten": "Tim bò, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 89.0,
+    "protein": 15.0,
+    "carbohydrate": 0.6,
+    "chat_beo": 3.0
+  },
+  {
+    "ma": "VDD_7055002",
+    "ten": "Tim bò, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 131.0,
+    "protein": 22.06,
+    "carbohydrate": 0.88,
+    "chat_beo": 4.41
+  },
+  {
+    "ma": "VDD_7057",
+    "ten": "Tim lợn, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 94.0,
+    "protein": 15.1,
+    "carbohydrate": 1.2,
+    "chat_beo": 3.2
+  },
+  {
+    "ma": "VDD_7057002",
+    "ten": "Tim lợn, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 138.0,
+    "protein": 22.21,
+    "carbohydrate": 1.76,
+    "chat_beo": 4.71
+  },
+  {
+    "ma": "VDD_7058",
+    "ten": "Tiết bò, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 75.0,
+    "protein": 18.0,
+    "carbohydrate": 0.4,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_7058002",
+    "ten": "Tiết bò, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 75.0,
+    "protein": 17.82,
+    "carbohydrate": 0.4,
+    "chat_beo": 0.2
+  },
+  {
+    "ma": "VDD_7060",
+    "ten": "Tiết lợn, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 25.0,
+    "protein": 5.7,
+    "carbohydrate": 0.2,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_7063",
+    "ten": "Ba tê lợn",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 326.0,
+    "protein": 10.8,
+    "carbohydrate": 15.4,
+    "chat_beo": 24.6
+  },
+  {
+    "ma": "VDD_7064",
+    "ten": "Chả lợn",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 517.0,
+    "protein": 10.8,
+    "carbohydrate": 5.1,
+    "chat_beo": 50.4
+  },
+  {
+    "ma": "VDD_7066",
+    "ten": "Dăm bông lợn",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 318.0,
+    "protein": 23.0,
+    "carbohydrate": 0.3,
+    "chat_beo": 25.0
+  },
+  {
+    "ma": "VDD_7069",
+    "ten": "Giò lụa, chín",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 205.0,
+    "protein": 16.9,
+    "carbohydrate": 1.8,
+    "chat_beo": 15.0
+  },
+  {
+    "ma": "VDD_7071",
+    "ten": "Lạp xường, lạp sườn",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 585.0,
+    "protein": 20.8,
+    "carbohydrate": 1.7,
+    "chat_beo": 55.0
+  },
+  {
+    "ma": "VDD_7072",
+    "ten": "Nem chạo",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 116.0,
+    "protein": 12.1,
+    "carbohydrate": 12.9,
+    "chat_beo": 1.6
+  },
+  {
+    "ma": "VDD_7073",
+    "ten": "Nem chua",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 125.0,
+    "protein": 20.7,
+    "carbohydrate": 3.2,
+    "chat_beo": 3.3
+  },
+  {
+    "ma": "VDD_7075",
+    "ten": "Thịt bò khô",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 239.0,
+    "protein": 51.0,
+    "carbohydrate": 5.2,
+    "chat_beo": 1.6
+  },
+  {
+    "ma": "VDD_7082",
+    "ten": "Lòng gà (cả bộ), tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 119.0,
+    "protein": 17.88,
+    "carbohydrate": 1.79,
+    "chat_beo": 4.47
+  },
+  {
+    "ma": "VDD_7085",
+    "ten": "Thịt lợn, nạc thăn, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 118.0,
+    "protein": 23.0,
+    "carbohydrate": 0.04,
+    "chat_beo": 2.9
+  },
+  {
+    "ma": "VDD_7085002",
+    "ten": "Thịt lợn nạc thăn, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 100.0,
+    "protein": 19.49,
+    "carbohydrate": 0.03,
+    "chat_beo": 2.46
+  },
+  {
+    "ma": "VDD_7086",
+    "ten": "Thịt lợn nửa nạc, nửa mỡ, nướng",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 401.0,
+    "protein": 20.5,
+    "carbohydrate": 0.56,
+    "chat_beo": 35.2
+  },
+  {
+    "ma": "VDD_7088",
+    "ten": "Thịt gà công nghiệp, đùi, tươi",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 137.0,
+    "protein": 18.0,
+    "carbohydrate": 0.89,
+    "chat_beo": 6.8
+  },
+  {
+    "ma": "VDD_7088002",
+    "ten": "Thịt gà công nghiệp, đùi, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 190.0,
+    "protein": 25.0,
+    "carbohydrate": 1.24,
+    "chat_beo": 9.44
+  },
+  {
+    "ma": "VDD_7091",
+    "ten": "Chả lá lốt, rán",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 306.0,
+    "protein": 20.0,
+    "carbohydrate": 2.3,
+    "chat_beo": 24.8
+  },
+  {
+    "ma": "VDD_7095003",
+    "ten": "Thịt bò, vai, hấp",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 191.0,
+    "protein": 32.46,
+    "carbohydrate": 0.24,
+    "chat_beo": 6.69
+  },
+  {
+    "ma": "VDD_7108002",
+    "ten": "Thịt gà, ta, chân, đùi, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 214.0,
+    "protein": 20.0,
+    "carbohydrate": 0.2,
+    "chat_beo": 14.3
+  },
+  {
+    "ma": "VDD_7118002",
+    "ten": "Mọc, từ thịt lợn, nấu canh",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 286.0,
+    "protein": 14.4,
+    "carbohydrate": 8.06,
+    "chat_beo": 22.2
+  },
+  {
+    "ma": "VDD_7123002",
+    "ten": "Tiết ngan, luộc",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 50.0,
+    "protein": 12.17,
+    "carbohydrate": 0.06,
+    "chat_beo": 0.06
+  },
+  {
+    "ma": "VDD_7143",
+    "ten": "Xúc xích bò",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 178.0,
+    "protein": 10.2,
+    "carbohydrate": 13.5,
+    "chat_beo": 8.83
+  },
+  {
+    "ma": "VDD_7144",
+    "ten": "Tiết gà",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 25.0,
+    "protein": 5.7,
+    "carbohydrate": 0.2,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_7145",
+    "ten": "Tiết dê",
+    "nhom": "Thịt và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 25.0,
+    "protein": 5.7,
+    "carbohydrate": 0.2,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_8033",
+    "ten": "Cua bể, tươi",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 103.0,
+    "protein": 17.5,
+    "carbohydrate": 7.0,
+    "chat_beo": 0.6
+  },
+  {
+    "ma": "VDD_8034",
+    "ten": "Cua đồng, tươi",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 87.0,
+    "protein": 12.3,
+    "carbohydrate": 2.0,
+    "chat_beo": 3.3
+  },
+  {
+    "ma": "VDD_8036",
+    "ten": "Hải sâm, tươi",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 90.0,
+    "protein": 21.5,
+    "carbohydrate": 0.2,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_8037",
+    "ten": "Hến, tươi",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 45.0,
+    "protein": 4.5,
+    "carbohydrate": 5.1,
+    "chat_beo": 0.7
+  },
+  {
+    "ma": "VDD_8038",
+    "ten": "Lươn, tươi",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 130.0,
+    "protein": 18.4,
+    "carbohydrate": 10.7,
+    "chat_beo": 1.5
+  },
+  {
+    "ma": "VDD_8039",
+    "ten": "Mực khô, sống",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 291.0,
+    "protein": 60.1,
+    "carbohydrate": 2.5,
+    "chat_beo": 4.5
+  },
+  {
+    "ma": "VDD_8041",
+    "ten": "Ốc bươu, tươi",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 84.0,
+    "protein": 11.1,
+    "carbohydrate": 8.3,
+    "chat_beo": 0.7
+  },
+  {
+    "ma": "VDD_8041002",
+    "ten": "Ốc bươu, luộc",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 336.0,
+    "protein": 44.4,
+    "carbohydrate": 33.2,
+    "chat_beo": 2.8
+  },
+  {
+    "ma": "VDD_8042",
+    "ten": "Ốc đá, tươi",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 63.0,
+    "protein": 11.2,
+    "carbohydrate": 3.9,
+    "chat_beo": 0.3
+  },
+  {
+    "ma": "VDD_8043",
+    "ten": "Ốc nhồi, tươi",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 84.0,
+    "protein": 11.9,
+    "carbohydrate": 7.6,
+    "chat_beo": 0.7
+  },
+  {
+    "ma": "VDD_8043003",
+    "ten": "Ốc nhồi, hấp",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 337.0,
+    "protein": 47.6,
+    "carbohydrate": 30.4,
+    "chat_beo": 2.8
+  },
+  {
+    "ma": "VDD_8044",
+    "ten": "Ốc vặn, raw",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 72.0,
+    "protein": 12.2,
+    "carbohydrate": 4.3,
+    "chat_beo": 0.7
+  },
+  {
+    "ma": "VDD_8044002",
+    "ten": "Ốc vặn, luộc",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 289.0,
+    "protein": 48.8,
+    "carbohydrate": 17.2,
+    "chat_beo": 2.8
+  },
+  {
+    "ma": "VDD_8044003",
+    "ten": "Ốc vặn, hấp",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 289.0,
+    "protein": 48.8,
+    "carbohydrate": 17.2,
+    "chat_beo": 2.8
+  },
+  {
+    "ma": "VDD_8044014",
+    "ten": "Ốc vặn, nướng",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 289.0,
+    "protein": 48.8,
+    "carbohydrate": 17.2,
+    "chat_beo": 2.8
+  },
+  {
+    "ma": "VDD_8048",
+    "ten": "Sò, tươi",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 51.0,
+    "protein": 8.8,
+    "carbohydrate": 3.0,
+    "chat_beo": 0.4
+  },
+  {
+    "ma": "VDD_8050",
+    "ten": "Tép khô, sống",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 269.0,
+    "protein": 59.8,
+    "carbohydrate": 0.7,
+    "chat_beo": 3.0
+  },
+  {
+    "ma": "VDD_8051",
+    "ten": "Tôm biển, tươi",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 82.0,
+    "protein": 17.6,
+    "carbohydrate": 0.9,
+    "chat_beo": 0.9
+  },
+  {
+    "ma": "VDD_8051002",
+    "ten": "Tôm biển, luộc",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 82.0,
+    "protein": 17.6,
+    "carbohydrate": 0.9,
+    "chat_beo": 0.9
+  },
+  {
+    "ma": "VDD_8051014",
+    "ten": "Tôm biển, nướng",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 124.0,
+    "protein": 26.67,
+    "carbohydrate": 1.36,
+    "chat_beo": 1.36
+  },
+  {
+    "ma": "VDD_8053",
+    "ten": "Tôm biển, khô",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 347.0,
+    "protein": 75.6,
+    "carbohydrate": 2.5,
+    "chat_beo": 3.8
+  },
+  {
+    "ma": "VDD_8054",
+    "ten": "Trai, nước ngọt, tươi",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 38.0,
+    "protein": 4.6,
+    "carbohydrate": 2.5,
+    "chat_beo": 1.1
+  },
+  {
+    "ma": "VDD_8055",
+    "ten": "Bánh phồng tôm, rán",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 676.0,
+    "protein": 1.6,
+    "carbohydrate": 34.1,
+    "chat_beo": 59.2
+  },
+  {
+    "ma": "VDD_8056",
+    "ten": "Bánh phồng tôm, sống",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 381.0,
+    "protein": 3.4,
+    "carbohydrate": 75.3,
+    "chat_beo": 7.4
+  },
+  {
+    "ma": "VDD_8057",
+    "ten": "Bột cá, sống",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 323.0,
+    "protein": 71.2,
+    "carbohydrate": 3.0,
+    "chat_beo": 2.9
+  },
+  {
+    "ma": "VDD_8058",
+    "ten": "Ruốc cá quả",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 312.0,
+    "protein": 65.7,
+    "carbohydrate": 3.0,
+    "chat_beo": 4.1
+  },
+  {
+    "ma": "VDD_8059",
+    "ten": "Ruốc tôm",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 305.0,
+    "protein": 65.5,
+    "carbohydrate": 3.7,
+    "chat_beo": 3.1
+  },
+  {
+    "ma": "VDD_8060",
+    "ten": "Cá chim",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 143.0,
+    "protein": 17.7,
+    "carbohydrate": 3.6,
+    "chat_beo": 6.4
+  },
+  {
+    "ma": "VDD_8061",
+    "ten": "Cá chim trắng",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 247.0,
+    "protein": 15.1,
+    "carbohydrate": 3.42,
+    "chat_beo": 19.2
+  },
+  {
+    "ma": "VDD_8062",
+    "ten": "Cá điêu hồng",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 111.0,
+    "protein": 17.1,
+    "carbohydrate": 3.11,
+    "chat_beo": 3.3
+  },
+  {
+    "ma": "VDD_8063",
+    "ten": "Cá basa, phi lê",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 67.0,
+    "protein": 9.7,
+    "carbohydrate": 5.32,
+    "chat_beo": 0.8
+  },
+  {
+    "ma": "VDD_8064",
+    "ten": "Chả cá basa",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 186.0,
+    "protein": 11.1,
+    "carbohydrate": 6.12,
+    "chat_beo": 13.0
+  },
+  {
+    "ma": "VDD_8064008",
+    "ten": "Chả cá basa, rán",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 186.0,
+    "protein": 11.1,
+    "carbohydrate": 6.12,
+    "chat_beo": 13.0
+  },
+  {
+    "ma": "VDD_8065",
+    "ten": "Con trùng trục",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 108.0,
+    "protein": 14.4,
+    "carbohydrate": 9.65,
+    "chat_beo": 1.3
+  },
+  {
+    "ma": "VDD_8066",
+    "ten": "Ngao biển trắng",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 42.0,
+    "protein": 5.37,
+    "carbohydrate": 4.03,
+    "chat_beo": 0.44
+  },
+  {
+    "ma": "VDD_8069",
+    "ten": "Thịt cua",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 103.0,
+    "protein": 17.5,
+    "carbohydrate": 7.0,
+    "chat_beo": 0.6
+  },
+  {
+    "ma": "VDD_8070002",
+    "ten": "Sò huyết, luộc",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 316.0,
+    "protein": 54.0,
+    "carbohydrate": 18.8,
+    "chat_beo": 2.8
+  },
+  {
+    "ma": "VDD_8074002",
+    "ten": "Ốc móng tay, luộc",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 123.0,
+    "protein": 15.89,
+    "carbohydrate": 2.05,
+    "chat_beo": 5.65
+  },
+  {
+    "ma": "VDD_8074014",
+    "ten": "Ốc móng tay, nướng",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 123.0,
+    "protein": 15.89,
+    "carbohydrate": 2.05,
+    "chat_beo": 5.65
+  },
+  {
+    "ma": "VDD_8075002",
+    "ten": "Ốc hương, luộc",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 94.0,
+    "protein": 22.4,
+    "carbohydrate": 2.4,
+    "chat_beo": 2.7
+  },
+  {
+    "ma": "VDD_8075003",
+    "ten": "Ốc hương, hấp",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 94.0,
+    "protein": 22.4,
+    "carbohydrate": 2.4,
+    "chat_beo": 2.7
+  },
+  {
+    "ma": "VDD_8075014",
+    "ten": "Ốc hương, nướng",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 94.0,
+    "protein": 22.4,
+    "carbohydrate": 2.4,
+    "chat_beo": 2.7
+  },
+  {
+    "ma": "VDD_8076003",
+    "ten": "Ốc len, hấp",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 94.0,
+    "protein": 22.4,
+    "carbohydrate": 2.4,
+    "chat_beo": 2.7
+  },
+  {
+    "ma": "VDD_8076014",
+    "ten": "Ốc len, nướng",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 94.0,
+    "protein": 22.4,
+    "carbohydrate": 2.4,
+    "chat_beo": 2.7
+  },
+  {
+    "ma": "VDD_8079002",
+    "ten": "Sò dương, luộc",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 261.0,
+    "protein": 48.24,
+    "carbohydrate": 12.72,
+    "chat_beo": 1.96
+  },
+  {
+    "ma": "VDD_8079003",
+    "ten": "Sò dương, hấp",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 261.0,
+    "protein": 48.24,
+    "carbohydrate": 12.72,
+    "chat_beo": 1.96
+  },
+  {
+    "ma": "VDD_8079014",
+    "ten": "Sò dương, nướng",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 261.0,
+    "protein": 48.24,
+    "carbohydrate": 12.72,
+    "chat_beo": 1.96
+  },
+  {
+    "ma": "VDD_8080002",
+    "ten": "Sò điệp, luộc",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 69.0,
+    "protein": 12.1,
+    "carbohydrate": 3.18,
+    "chat_beo": 0.49
+  },
+  {
+    "ma": "VDD_8080003",
+    "ten": "Sò điệp, hấp",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 69.0,
+    "protein": 12.1,
+    "carbohydrate": 3.18,
+    "chat_beo": 0.49
+  },
+  {
+    "ma": "VDD_8080014",
+    "ten": "Sò điệp, nướng",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 69.0,
+    "protein": 12.1,
+    "carbohydrate": 3.18,
+    "chat_beo": 0.49
+  },
+  {
+    "ma": "VDD_8081003",
+    "ten": "Sò lông, hấp",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 316.0,
+    "protein": 54.0,
+    "carbohydrate": 18.8,
+    "chat_beo": 2.8
+  },
+  {
+    "ma": "VDD_8081014",
+    "ten": "Sò lông, nướng",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 316.0,
+    "protein": 54.0,
+    "carbohydrate": 18.8,
+    "chat_beo": 2.8
+  },
+  {
+    "ma": "VDD_8093",
+    "ten": "Tôm tít (bề bề)",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 82.0,
+    "protein": 17.6,
+    "carbohydrate": 0.9,
+    "chat_beo": 0.9
+  },
+  {
+    "ma": "VDD_8094",
+    "ten": "Tu hài",
+    "nhom": "Thủy sản và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 42.0,
+    "protein": 5.37,
+    "carbohydrate": 4.03,
+    "chat_beo": 0.44
+  },
+  {
+    "ma": "VDD_9001",
+    "ten": "Trứng gà ta",
+    "nhom": "Trứng và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 150.0,
+    "protein": 12.96,
+    "carbohydrate": 1.25,
+    "chat_beo": 10.33
+  },
+  {
+    "ma": "VDD_9002",
+    "ten": "Lòng đỏ trứng gà",
+    "nhom": "Trứng và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 327.0,
+    "protein": 13.6,
+    "carbohydrate": 1.0,
+    "chat_beo": 29.8
+  },
+  {
+    "ma": "VDD_9003",
+    "ten": "Lòng trắng trứng gà",
+    "nhom": "Trứng và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 46.0,
+    "protein": 10.3,
+    "carbohydrate": 1.0,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_9004",
+    "ten": "Trứng vịt",
+    "nhom": "Trứng và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 172.0,
+    "protein": 13.02,
+    "carbohydrate": 2.94,
+    "chat_beo": 12.02
+  },
+  {
+    "ma": "VDD_9005",
+    "ten": "Lòng đỏ trứng vịt",
+    "nhom": "Trứng và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 364.0,
+    "protein": 13.6,
+    "carbohydrate": 4.8,
+    "chat_beo": 32.3
+  },
+  {
+    "ma": "VDD_9006",
+    "ten": "Lòng trắng trứng vịt",
+    "nhom": "Trứng và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 47.0,
+    "protein": 10.7,
+    "carbohydrate": 0.8,
+    "chat_beo": 0.1
+  },
+  {
+    "ma": "VDD_9007",
+    "ten": "Trứng chim cút",
+    "nhom": "Trứng và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 157.0,
+    "protein": 12.78,
+    "carbohydrate": 2.89,
+    "chat_beo": 10.47
+  },
+  {
+    "ma": "VDD_9009",
+    "ten": "Trứng cá muối",
+    "nhom": "Trứng và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 274.0,
+    "protein": 24.6,
+    "carbohydrate": 3.5,
+    "chat_beo": 17.9
+  },
+  {
+    "ma": "VDD_9010",
+    "ten": "Trứng vịt lộn",
+    "nhom": "Trứng và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 182.0,
+    "protein": 13.6,
+    "carbohydrate": 4.0,
+    "chat_beo": 12.4
+  },
+  {
+    "ma": "VDD_9011",
+    "ten": "Bột trứng",
+    "nhom": "Trứng và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 563.0,
+    "protein": 44.0,
+    "carbohydrate": 1.8,
+    "chat_beo": 42.2
+  },
+  {
+    "ma": "VDD_9012",
+    "ten": "Trứng gà công nghiệp",
+    "nhom": "Trứng và sản phẩm chế biến",
+    "don_vi": "g",
+    "nang_luong": 132.0,
+    "protein": 12.79,
+    "carbohydrate": 1.89,
+    "chat_beo": 8.17
+  }
+]
