@@ -1,0 +1,23 @@
+﻿PHÂN CÔNG ĐỒ ÁN
+==================================================================
+1. HUỲNH ĐĂNG VINH – Xử lý dữ liệu và tính toán dinh dưỡng
+------------------------------------------------------------------
+Công việc phụ trách
+  - Xây dựng các lớp thực phẩm, khẩu phần, bữa ăn và mục tiêu.
+  - Đọc, ghi dữ liệu JSON, tính dinh dưỡng và gợi ý thực đơn.
+  - Thu thập danh mục thực phẩm bằng Requests và Beautiful Soup.
+
+2. NGUYỄN QUỐC VŨ – Thiết kế và kiểm thử giao diện
+------------------------------------------------------------------
+Công việc phụ trách
+  - Thiết kế giao diện Tkinter, ảnh nền và biểu mẫu nhập liệu.
+  - Xây dựng bảng dữ liệu, biểu đồ thống kê và thanh tiến độ.
+  - Kiểm tra hiển thị và thao tác trên các màn hình.
+
+3. HỒ HOÀI ÂN – Điều khiển chương trình và tích hợp hệ thống
+------------------------------------------------------------------
+Công việc phụ trách
+  - Xử lý thao tác đăng ký, đăng nhập và quản lý tài khoản.
+  - Kết nối giao diện với dữ liệu ở các trang Nhật ký, Thực đơn,
+    Thực phẩm và Thống kê.
+  - Chạy thử chương trình sau khi ghép đủ tệp của cả nhóm.
